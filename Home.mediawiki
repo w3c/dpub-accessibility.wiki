@@ -36,8 +36,7 @@ TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/p
 TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/failures.html WCAG Common Failures]
 
 ==EPUB Specific Techniques==
-TODO: Do we have any techniques we need to add which are not covered?
-
+[https://docs.google.com/spreadsheets/d/125hGDyBfr8fHtN0kRr_yKgXrrEXqFLAHIQhUcoGGLnU/edit?usp=sharing DPUB Specific Techniques]
 
 =Failed Attempt at Wiki Table=
 Format of column widths didn't work.
