@@ -1,3 +1,48 @@
+=A11Y DPUB Techniques based on WCAG 2.0 Techniques=
+==General==
+[https://docs.google.com/spreadsheets/d/1ipDBubJUy4K7dkFlyPp5e9tctSMiOjQ1xlh4QaGIr6w/edit#gid=0 DPUB's General Techniques] - [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/general.html WCAG General Techniques]
+
+==HTML and XHTML Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/html.html WCAG HTML Techniques]
+
+==CSS Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/css.html WCAG CSS Techniques]
+
+==Client-side Scripting Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/client-side-scripting.html WCAG Client-Side Techniques]
+
+==Server-side Scripting Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/server-side-scripting.html WCAG Server-Side Techniques]
+
+==SMIL Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/smil.html WCAG SMIL Techniques]
+
+==Plain Text Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/text.html WCAG Plain Text Techniques]
+
+==ARIA Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/aria.html WCAG ARIA Techniques]
+
+==Flash Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/flash.html WCAG Flash Techniques]
+
+==Silverlight Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/silverlight.html WCAG SilverLight Techniques]
+
+==PDF Techniques==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/pdf.html WCAG PDF Techniques]
+
+==Common Failures==
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/failures.html WCAG Common Failures]
+
+==EPUB Specific Techniques==
+TODO: Do we have any techniques we need to add which are not covered?
+
+
+=Failed Attempt at Wiki Table=
+Format of column widths didn't work.
+TODO: after we have our Google Sheets with the Techniques transfer to a Wiki Table inside the W3C framework.
+
 ==Resources and instructions==
 [[Techniques Resources and Instructions]]
 
