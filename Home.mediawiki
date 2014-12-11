@@ -38,7 +38,7 @@ TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/f
 ==EPUB Specific Techniques==
 [https://docs.google.com/spreadsheets/d/125hGDyBfr8fHtN0kRr_yKgXrrEXqFLAHIQhUcoGGLnU/edit?usp=sharing DPUB Specific Techniques]
 
-=Failed Attempt at Wiki Table=
+=Failed Attempt at Wiki Table (IGNORE FOR NOW)=
 Format of column widths didn't work.
 TODO: after we have our Google Sheets with the Techniques transfer to a Wiki Table inside the W3C framework.
 
