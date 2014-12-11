@@ -6,7 +6,7 @@
 [https://docs.google.com/spreadsheets/d/1WOfpEVnZYHqfjgJp7roNE_xaJN-Y3u6PxkauaKgyNqc/edit?usp=sharing DPUB's HTML Techniques] [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/html.html WCAG HTML Techniques]
 
 ==CSS Techniques==
-TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/css.html WCAG CSS Techniques]
+[https://docs.google.com/spreadsheets/d/1fL9REi-bEvzvL17I4QQWkgNUPAMyIOlndG-Yg3DolrQ/edit?usp=sharing DPUB's CSS Techniques] - [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/css.html WCAG CSS Techniques]
 
 ==Client-side Scripting Techniques==
 TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/client-side-script.html WCAG Client-Side Techniques]
