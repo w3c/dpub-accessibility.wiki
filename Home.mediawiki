@@ -21,7 +21,7 @@ TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/s
 TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/text.html WCAG Plain Text Techniques]
 
 ==ARIA Techniques==
-TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/aria.html WCAG ARIA Techniques]
+[https://docs.google.com/spreadsheets/d/1a-k7Yeno07B4VgqSeVjt0c2oKvrw4cF0JGFrYpF3XeE/edit?usp=sharing DPUB's ARIA Techniques] [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/aria.html WCAG ARIA Techniques]
 
 ==Flash Techniques==
 TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/flash.html WCAG Flash Techniques]
