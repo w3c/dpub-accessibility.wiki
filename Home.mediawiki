@@ -9,10 +9,10 @@ TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/h
 TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/css.html WCAG CSS Techniques]
 
 ==Client-side Scripting Techniques==
-TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/client-side-scripting.html WCAG Client-Side Techniques]
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/client-side-script.html WCAG Client-Side Techniques]
 
 ==Server-side Scripting Techniques==
-TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/server-side-scripting.html WCAG Server-Side Techniques]
+TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/server-side-script.html WCAG Server-Side Techniques]
 
 ==SMIL Techniques==
 TODO: Anything for EPUB? [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/smil.html WCAG SMIL Techniques]
