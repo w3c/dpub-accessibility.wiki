@@ -47,13 +47,13 @@
 [https://docs.google.com/spreadsheets/d/1GrbJ_Szq9L1qTgWMibw9VpMqubwUwJOvYNXZnBcEW4w/edit?usp=sharing DPUB'S Section 1] - [http://www.w3.org/TR/ATAG10-TECHS/imp1 ATAG Section 1]
 
 ==Generate Standard Markup==
-[ DPUB's Section 2] - [http://www.w3.org/TR/ATAG10-TECHS/imp2 ATAG's Section 2]
+[https://docs.google.com/spreadsheets/d/1rpkS0qI2epVObyN9y-H7bOpioeI5xLC6abODxnRXMlY/edit?usp=sharing DPUB's Section 2] - [http://www.w3.org/TR/ATAG10-TECHS/imp2 ATAG's Section 2]
 
 ==Support the creation of accessible content==
-[ DPUB's Section 3] - [http://www.w3.org/TR/ATAG10-TECHS/imp3 ATAG's Section 3]
+[https://docs.google.com/spreadsheets/d/1Qn9BDatg0c_5l6qnCAUCdm6jqz5JQ7DqsUmInnbZ1nM/edit?usp=sharing DPUB's Section 3] - [http://www.w3.org/TR/ATAG10-TECHS/imp3 ATAG's Section 3]
 
 ==Provide ways of checking and correcting inaccessible content:==
-[ DPUB's Section 4] - [http://www.w3.org/TR/ATAG10-TECHS/imp4 ATAG's Section 4]
+[https://docs.google.com/spreadsheets/d/1i4OukWJv2JB9aJz_JSYUPMaC-CxLhpKUdJ7Q47c5x8w/edit?usp=sharing DPUB's Section 4] - [http://www.w3.org/TR/ATAG10-TECHS/imp4 ATAG's Section 4]
 
 ==Integrate accessibility solutions into the overall "look and feel"==
 [ DPUB's Section 5] - [http://www.w3.org/TR/ATAG10-TECHS/imp5 ATAG's Section 5]
