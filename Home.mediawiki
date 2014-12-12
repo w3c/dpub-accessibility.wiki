@@ -56,13 +56,13 @@
 [https://docs.google.com/spreadsheets/d/1i4OukWJv2JB9aJz_JSYUPMaC-CxLhpKUdJ7Q47c5x8w/edit?usp=sharing DPUB's Section 4] - [http://www.w3.org/TR/ATAG10-TECHS/imp4 ATAG's Section 4]
 
 ==Integrate accessibility solutions into the overall "look and feel"==
-[ DPUB's Section 5] - [http://www.w3.org/TR/ATAG10-TECHS/imp5 ATAG's Section 5]
+[https://docs.google.com/spreadsheets/d/1Y7UAQpeEbq2Nn64_vjfGr52Aez8oJd9wAo9AH4EsoWQ/edit?usp=sharing DPUB's Section 5] - [http://www.w3.org/TR/ATAG10-TECHS/imp5 ATAG's Section 5]
 
 ==Promote accessibility in help and documentation==
-[ DPUB's Section 6] - [http://www.w3.org/TR/ATAG10-TECHS/imp6 ATAG's Section 6]
+[https://docs.google.com/spreadsheets/d/1dL79YDBfjQVfhEc0uJZyib6pr8qoQgygg2e71L1RIsg/edit?usp=sharing DPUB's Section 6] - [http://www.w3.org/TR/ATAG10-TECHS/imp6 ATAG's Section 6]
 
 ==Ensure that the authoring tool is accessible to authors with disabilities==
-[ DPUB's Section 7] - [http://www.w3.org/TR/ATAG10-TECHS/imp7 ATAG's Section 7]
+[https://docs.google.com/spreadsheets/d/1wroDPg8F6hVW2hIGF8Zvf_bU2zAwtcMY7gStnwV-b9c/edit?usp=sharing DPUB's Section 7] - [http://www.w3.org/TR/ATAG10-TECHS/imp7 ATAG's Section 7]
 
 
 
