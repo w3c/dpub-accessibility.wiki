@@ -1,4 +1,5 @@
-=A11Y DPUB Techniques based on WCAG 2.0 Techniques=
+=A11Y DPUB Techniques based on WCAG 2.0=
+
 ==General==
 [https://docs.google.com/spreadsheets/d/1ipDBubJUy4K7dkFlyPp5e9tctSMiOjQ1xlh4QaGIr6w/edit?usp=sharing DPUB's General Techniques] - [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/general.html WCAG General Techniques]
 
@@ -35,8 +36,39 @@
 ==Common Failures==
 [https://docs.google.com/spreadsheets/d/14TaifBye_leDtbQnKA8bkinpl7icGuyvMqxlmVJSY2M/edit?usp=sharing DPUB's Common Failures] - [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/failures.html WCAG Common Failures]
 
-==EPUB Specific Techniques==
+==DPUB Specific Techniques==
 [https://docs.google.com/spreadsheets/d/125hGDyBfr8fHtN0kRr_yKgXrrEXqFLAHIQhUcoGGLnU/edit?usp=sharing DPUB Specific Techniques]
+
+
+=A11Y DPUB Techniques based on ATAG 1.0=
+[http://www.w3.org/TR/ATAG10-TECHS/#Implementa ATAG 1.0 Techniques]
+
+==Support Accessible Authoring Practices==
+[https://docs.google.com/spreadsheets/d/1GrbJ_Szq9L1qTgWMibw9VpMqubwUwJOvYNXZnBcEW4w/edit?usp=sharing DPUB'S Section 1] - [http://www.w3.org/TR/ATAG10-TECHS/imp1 ATAG Section 1]
+
+==Generate Standard Markup==
+[ DPUB's Section 2] - [http://www.w3.org/TR/ATAG10-TECHS/imp2 ATAG's Section 2]
+
+==Support the creation of accessible content==
+[ DPUB's Section 3] - [http://www.w3.org/TR/ATAG10-TECHS/imp3 ATAG's Section 3]
+
+==Provide ways of checking and correcting inaccessible content:==
+[ DPUB's Section 4] - [http://www.w3.org/TR/ATAG10-TECHS/imp4 ATAG's Section 4]
+
+==Integrate accessibility solutions into the overall "look and feel"==
+[ DPUB's Section 5] - [http://www.w3.org/TR/ATAG10-TECHS/imp5 ATAG's Section 5]
+
+==Promote accessibility in help and documentation==
+[ DPUB's Section 6] - [http://www.w3.org/TR/ATAG10-TECHS/imp6 ATAG's Section 6]
+
+==Ensure that the authoring tool is accessible to authors with disabilities==
+[ DPUB's Section 7] - [http://www.w3.org/TR/ATAG10-TECHS/imp7 ATAG's Section 7]
+
+
+
+
+
+
 
 =Failed Attempt at Wiki Table (IGNORE FOR NOW)=
 Format of column widths didn't work.
