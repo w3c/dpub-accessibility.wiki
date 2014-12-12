@@ -1,6 +1,6 @@
 =A11Y DPUB Techniques based on WCAG 2.0 Techniques=
 ==General==
-[https://docs.google.com/spreadsheets/d/1ipDBubJUy4K7dkFlyPp5e9tctSMiOjQ1xlh4QaGIr6w/edit#gid=0 DPUB's General Techniques] - [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/general.html WCAG General Techniques]
+[https://docs.google.com/spreadsheets/d/1ipDBubJUy4K7dkFlyPp5e9tctSMiOjQ1xlh4QaGIr6w/edit?usp=sharing DPUB's General Techniques] - [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/general.html WCAG General Techniques]
 
 ==HTML and XHTML Techniques==
 [https://docs.google.com/spreadsheets/d/1WOfpEVnZYHqfjgJp7roNE_xaJN-Y3u6PxkauaKgyNqc/edit?usp=sharing DPUB's HTML Techniques] - [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/html.html WCAG HTML Techniques]
