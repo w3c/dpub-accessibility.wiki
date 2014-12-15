@@ -125,15 +125,28 @@
 [http://www.w3.org/TR/UAAG20/#gl-time-independent UUAG Time-Independent Interaction]
 
 ===Guideline 2.10: Flashing===
-[]
+[http://www.w3.org/TR/UAAG20/#gl-prevent-flash UUAG Flashing]
 
 ===Guideline 2.11: Time-based media===
+[http://www.w3.org/TR/UAAG20/#gl-control-inaccessible-content UUAG Time-Based Media]
+
 ===Guideline 2.12: Other Input Devices===
+[http://www.w3.org/TR/UAAG20/#gl-other-devices UUAG Other Input Devices]
+
 ==PRINCIPLE 3: Understandable==
 ===Guideline 3.1: Mistakes===
+[http://www.w3.org/TR/UAAG20/#gl-avoid-mistakes UUAG Mistakes]
+
 ===Guideline 3.2: Documentation===
+[http://www.w3.org/TR/UAAG20/#gl-doc-access-features UUAG Documentation]
+
 ===Guideline 3.3: Predictable===
+[http://www.w3.org/TR/UAAG20/#gl-predictable-operation UUAG Predictable]
+
 ==PRINCIPLE 4. Programmatic access==
 ===Guideline 4.1: Assistive technology===
+[http://www.w3.org/TR/UAAG20/#gl-AT-access UUAG Assistive Technology]
+
 ==PRINCIPLE 5: Specifications and conventions==
 ===Guideline 5.1: Follow specifications===
+[http://www.w3.org/TR/UAAG20/#gl-obs-env-conventions UUAG Specifications and Conventions]
