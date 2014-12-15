@@ -63,3 +63,37 @@
 
 ==Ensure that the authoring tool is accessible to authors with disabilities==
 [https://docs.google.com/spreadsheets/d/1wroDPg8F6hVW2hIGF8Zvf_bU2zAwtcMY7gStnwV-b9c/edit?usp=sharing DPUB's Section 7] - [http://www.w3.org/TR/ATAG10-TECHS/imp7 ATAG's Section 7]
+
+=UAAG Guidelines andPrinciples=
+==PRINCIPLE 1: Perceivable==
+===Guideline 1.1: Alternative content===
+===Guideline 1.2: Missing content===
+===Guideline 1.3: Highlighting===
+===Guideline 1.4: Text configuration===
+===Guideline 1.5: Volume configuration===
+===Guideline 1.6: Synthesized speech configuration===
+===Guideline 1.7: User style sheet configuration===
+===Guideline 1.8: Orientation in viewports===
+===Guideline 1.9: Alternative views===
+===Guideline 1.10: Element Information===
+==PRINCIPLE 2. Operable==
+===Guideline 2.1: Keyboard access===
+===Guideline 2.2: Sequential navigation===
+===Guideline 2.3: Direct navigation and activation===
+===Guideline 2.4: Text Search===
+===Guideline 2.5: Structural navigation===
+===Guideline 2.6: Event handlers===
+Guideline 2.7: Preference settings
+Guideline 2.8: Graphical controls
+Guideline 2.9: Time-independent interaction
+Guideline 2.10: Flashing
+Guideline 2.11: Time-based media
+Guideline 2.12: Other Input Devices
+PRINCIPLE 3: Understandable
+Guideline 3.1: Mistakes
+Guideline 3.2: Documentation
+Guideline 3.3: Predictable
+PRINCIPLE 4. Programmatic access
+Guideline 4.1: Assistive technology
+PRINCIPLE 5: Specifications and conventions
+Guideline 5.1: Follow specifications
