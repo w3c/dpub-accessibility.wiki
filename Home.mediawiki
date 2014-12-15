@@ -76,23 +76,57 @@
 [http://www.w3.org/TR/UAAG20/#gl-interaction-highlight UUAG Highlighting]
 
 ===Guideline 1.4: Text configuration===
+[http://www.w3.org/TR/UAAG20/#gl-text-config UUAG Text Configuration]
+
 ===Guideline 1.5: Volume configuration===
+[http://www.w3.org/TR/UAAG20/#gl-volume-config UUAG Volume Configuration]
+
 ===Guideline 1.6: Synthesized speech configuration===
+[http://www.w3.org/TR/UAAG20/#gl-speech-config UUAG Synthesized Speech Configuration]
+
 ===Guideline 1.7: User style sheet configuration===
+[http://www.w3.org/TR/UAAG20/#gl-style-sheets-config UUAG User Style Sheet Configuration]
+
 ===Guideline 1.8: Orientation in viewports===
+[http://www.w3.org/TR/UAAG20/#gl-viewport-orient UUAG Orientation in Viewports]
+
 ===Guideline 1.9: Alternative views===
+[http://www.w3.org/TR/UAAG20/#gl-alternative-views UUAG Alternative Views]
+
 ===Guideline 1.10: Element Information===
+[http://www.w3.org/TR/UAAG20/#gl-info-link UUAG Element Information]
+
 ==PRINCIPLE 2. Operable==
 ===Guideline 2.1: Keyboard access===
+[http://www.w3.org/TR/UAAG20/#gl-keyboard-access UUAG Keyboard Access]
+
 ===Guideline 2.2: Sequential navigation===
+[http://www.w3.org/TR/UAAG20/#gl-sequential-navigation UUAG Sequential Navigation]
+
 ===Guideline 2.3: Direct navigation and activation===
+[http://www.w3.org/TR/UAAG20/#gl-direct-navigation-and-activation UUAG Direct Navigation and Activation]
+
 ===Guideline 2.4: Text Search===
+[http://www.w3.org/TR/UAAG20/#gl-search-text UUAG Text Search]
+
 ===Guideline 2.5: Structural navigation===
+[http://www.w3.org/TR/UAAG20/#gl-nav-structure UUAG Structural Navigation]
+
 ===Guideline 2.6: Event handlers===
+[http://www.w3.org/TR/UAAG20/#gl-device-independent-handlers UUAG Event Handlers]
+
 ===Guideline 2.7: Preference settings===
+[http://www.w3.org/TR/UAAG20/#gl-store-prefs UUAG Preference Settings]
+
 ===Guideline 2.8: Graphical controls===
+[http://www.w3.org/TR/UAAG20/#gl-configure-controls UUAG Graphical Controls]
+
 ===Guideline 2.9: Time-independent interaction===
+[http://www.w3.org/TR/UAAG20/#gl-time-independent UUAG Time-Independent Interaction]
+
 ===Guideline 2.10: Flashing===
+[]
+
 ===Guideline 2.11: Time-based media===
 ===Guideline 2.12: Other Input Devices===
 ==PRINCIPLE 3: Understandable==
