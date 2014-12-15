@@ -70,28 +70,28 @@
 [https://docs.google.com/spreadsheets/d/1vdiffnJzPeIPQHGnEj1_LeW1-gLKyxXMbU09Pld8lk4/edit?usp=sharing DPUB's Alternative Content] - [http://www.w3.org/TR/UAAG20/#gl-access-alternative-content UUAG Alternative Content]
 
 ===Guideline 1.2: Missing content===
-[https://docs.google.com/spreadsheets/d/1X86qwaaFQOdZFrweBgmuAxruWt-G70Js4B3ndzIPCLM/edit?usp=sharing DPUB'sMissing Content] - [http://www.w3.org/TR/UAAG20/#gl-missing-alt UUAG Missing Content]
+[https://docs.google.com/spreadsheets/d/1X86qwaaFQOdZFrweBgmuAxruWt-G70Js4B3ndzIPCLM/edit?usp=sharing DPUB's Missing Content] - [http://www.w3.org/TR/UAAG20/#gl-missing-alt UUAG Missing Content]
 
 ===Guideline 1.3: Highlighting===
 [https://docs.google.com/spreadsheets/d/1mtvpa7Xr1ufkq4nosBYeWvBqpdDAmTQwyJxTcWLrUhg/edit?usp=sharing DPUB's Highlighting] - [http://www.w3.org/TR/UAAG20/#gl-interaction-highlight UUAG Highlighting]
 
 ===Guideline 1.4: Text configuration===
-[https://docs.google.com/spreadsheets/d/1QU5lZuATw_KC6BJxFM9F7cVG3uSHOxWnTdYaEQdj5l0/edit?usp=sharing DPUB'sText Configuration] - [http://www.w3.org/TR/UAAG20/#gl-text-config UUAG Text Configuration]
+[https://docs.google.com/spreadsheets/d/1QU5lZuATw_KC6BJxFM9F7cVG3uSHOxWnTdYaEQdj5l0/edit?usp=sharing DPUB's Text Configuration] - [http://www.w3.org/TR/UAAG20/#gl-text-config UUAG Text Configuration]
 
 ===Guideline 1.5: Volume configuration===
-[https://docs.google.com/spreadsheets/d/1RkeEE2RszJKkTjQCP-DxC-sZFkWcr5Elrm9aq8fsv30/edit?usp=sharing DPUB'sVolume Configuration] - [http://www.w3.org/TR/UAAG20/#gl-volume-config UUAG Volume Configuration]
+[https://docs.google.com/spreadsheets/d/1RkeEE2RszJKkTjQCP-DxC-sZFkWcr5Elrm9aq8fsv30/edit?usp=sharing DPUB's Volume Configuration] - [http://www.w3.org/TR/UAAG20/#gl-volume-config UUAG Volume Configuration]
 
 ===Guideline 1.6: Synthesized speech configuration===
-[https://docs.google.com/spreadsheets/d/1TUbTlLEUoUKUeti8qR8rkNoq3y7gBss3fr9JWGpwaWQ/edit?usp=sharing DPUB'sSynthesized Speech Configuration] - [http://www.w3.org/TR/UAAG20/#gl-speech-config UUAG Synthesized Speech Configuration]
+[https://docs.google.com/spreadsheets/d/1TUbTlLEUoUKUeti8qR8rkNoq3y7gBss3fr9JWGpwaWQ/edit?usp=sharing DPUB's Synthesized Speech Configuration] - [http://www.w3.org/TR/UAAG20/#gl-speech-config UUAG Synthesized Speech Configuration]
 
 ===Guideline 1.7: User style sheet configuration===
 [https://docs.google.com/spreadsheets/d/1PeL3xIQSg1SPKM7iAJTNMNNxLNm5wyuEsXCZP1FT8X8/edit?usp=sharing DPUB's User Style Sheet Configuration] - [http://www.w3.org/TR/UAAG20/#gl-style-sheets-config UUAG User Style Sheet Configuration]
 
 ===Guideline 1.8: Orientation in viewports===
-[https://docs.google.com/spreadsheets/d/1d3kq3i0JgsjQDN9sGTCZUf9392tEcxIdFSQwEbVjHFY/edit?usp=sharing DPUB's Orientation in Viewports] - [http://www.w3.org/TR/UAAG20/#gl-viewport-orient UUAG Orientation in Viewports]
+[https://docs.google.com/spreadsheets/d/1d3kq3i0JgsjQDN9sGTCZUf9392tEcxIdFSQwEbVjHFY/edit?usp=sharing DPUB's  Orientation in Viewports] - [http://www.w3.org/TR/UAAG20/#gl-viewport-orient UUAG Orientation in Viewports]
 
 ===Guideline 1.9: Alternative views===
-[https://docs.google.com/spreadsheets/d/1WGRHk-JCoUFBCa9uLi7BILWJY17mXginnlKzAzv0Iqk/edit?usp=sharing DPUB's Alternative Views] - [http://www.w3.org/TR/UAAG20/#gl-alternative-views UUAG Alternative Views]
+[https://docs.google.com/spreadsheets/d/1WGRHk-JCoUFBCa9uLi7BILWJY17mXginnlKzAzv0Iqk/edit?usp=sharing DPUB's  Alternative Views] - [http://www.w3.org/TR/UAAG20/#gl-alternative-views UUAG Alternative Views]
 
 ===Guideline 1.10: Element Information===
 [https://docs.google.com/spreadsheets/d/1R0j90e7-AX5XYa704d2KLm0is52gXtjOoePlgy9xSy4/edit?usp=sharing DPUB's Element Information] - [http://www.w3.org/TR/UAAG20/#gl-info-link UUAG Element Information]
