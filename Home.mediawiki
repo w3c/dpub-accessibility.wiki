@@ -98,55 +98,57 @@
 
 ==PRINCIPLE 2. Operable==
 ===Guideline 2.1: Keyboard access===
-[http://www.w3.org/TR/UAAG20/#gl-keyboard-access UUAG Keyboard Access]
+[ DPUB's Keyboard Access] - [http://www.w3.org/TR/UAAG20/#gl-keyboard-access UUAG Keyboard Access]
 
 ===Guideline 2.2: Sequential navigation===
-[http://www.w3.org/TR/UAAG20/#gl-sequential-navigation UUAG Sequential Navigation]
+[ DPUB's Sequential Navigation] - [http://www.w3.org/TR/UAAG20/#gl-sequential-navigation UUAG Sequential Navigation]
 
 ===Guideline 2.3: Direct navigation and activation===
-[http://www.w3.org/TR/UAAG20/#gl-direct-navigation-and-activation UUAG Direct Navigation and Activation]
+[ DPUB's Direct Navigation and Activation] - [http://www.w3.org/TR/UAAG20/#gl-direct-navigation-and-activation UUAG Direct Navigation and Activation]
 
 ===Guideline 2.4: Text Search===
-[http://www.w3.org/TR/UAAG20/#gl-search-text UUAG Text Search]
+[ DPUB's Text Search] - [http://www.w3.org/TR/UAAG20/#gl-search-text UUAG Text Search]
 
 ===Guideline 2.5: Structural navigation===
-[http://www.w3.org/TR/UAAG20/#gl-nav-structure UUAG Structural Navigation]
+[ DPUB's Structural Navigation] - [http://www.w3.org/TR/UAAG20/#gl-nav-structure UUAG Structural Navigation]
 
 ===Guideline 2.6: Event handlers===
-[http://www.w3.org/TR/UAAG20/#gl-device-independent-handlers UUAG Event Handlers]
+[ DPUB's Event Handlers] - [http://www.w3.org/TR/UAAG20/#gl-device-independent-handlers UUAG Event Handlers]
 
 ===Guideline 2.7: Preference settings===
-[http://www.w3.org/TR/UAAG20/#gl-store-prefs UUAG Preference Settings]
+[ DPUB's Preference Settings] - [http://www.w3.org/TR/UAAG20/#gl-store-prefs UUAG Preference Settings]
 
 ===Guideline 2.8: Graphical controls===
-[http://www.w3.org/TR/UAAG20/#gl-configure-controls UUAG Graphical Controls]
+[ DPUB's Graphical Controls] - [http://www.w3.org/TR/UAAG20/#gl-configure-controls UUAG Graphical Controls]
 
 ===Guideline 2.9: Time-independent interaction===
-[http://www.w3.org/TR/UAAG20/#gl-time-independent UUAG Time-Independent Interaction]
+[ DPUB's Time-Independent Interaction] - [http://www.w3.org/TR/UAAG20/#gl-time-independent UUAG Time-Independent Interaction]
 
 ===Guideline 2.10: Flashing===
-[http://www.w3.org/TR/UAAG20/#gl-prevent-flash UUAG Flashing]
+[ DPUB's Flashing] - [http://www.w3.org/TR/UAAG20/#gl-prevent-flash UUAG Flashing]
 
 ===Guideline 2.11: Time-based media===
-[http://www.w3.org/TR/UAAG20/#gl-control-inaccessible-content UUAG Time-Based Media]
+[ DPUB's Time-Based Media] - [http://www.w3.org/TR/UAAG20/#gl-control-inaccessible-content UUAG Time-Based Media]
 
 ===Guideline 2.12: Other Input Devices===
-[http://www.w3.org/TR/UAAG20/#gl-other-devices UUAG Other Input Devices]
+[ DPUB's Other Input Devices] - [http://www.w3.org/TR/UAAG20/#gl-other-devices UUAG Other Input Devices]
 
 ==PRINCIPLE 3: Understandable==
 ===Guideline 3.1: Mistakes===
-[http://www.w3.org/TR/UAAG20/#gl-avoid-mistakes UUAG Mistakes]
+[ DPUB's Avoiding Mistakes] - [http://www.w3.org/TR/UAAG20/#gl-avoid-mistakes UUAG Mistakes]
 
 ===Guideline 3.2: Documentation===
-[http://www.w3.org/TR/UAAG20/#gl-doc-access-features UUAG Documentation]
+[ DPUB's Documentation] - [http://www.w3.org/TR/UAAG20/#gl-doc-access-features UUAG Documentation]
 
 ===Guideline 3.3: Predictable===
-[http://www.w3.org/TR/UAAG20/#gl-predictable-operation UUAG Predictable]
+[ DPUB's Predictable] - [http://www.w3.org/TR/UAAG20/#gl-predictable-operation UUAG Predictable]
 
 ==PRINCIPLE 4. Programmatic access==
 ===Guideline 4.1: Assistive technology===
-[http://www.w3.org/TR/UAAG20/#gl-AT-access UUAG Assistive Technology]
+[ DPUB's Assistive Technology] - [http://www.w3.org/TR/UAAG20/#gl-AT-access UUAG Assistive Technology]
 
 ==PRINCIPLE 5: Specifications and conventions==
 ===Guideline 5.1: Follow specifications===
-[http://www.w3.org/TR/UAAG20/#gl-obs-env-conventions UUAG Specifications and Conventions]
+[ DPUB's Specifications and Conventions] - [http://www.w3.org/TR/UAAG20/#gl-obs-env-conventions UUAG Specifications and Conventions]
+
+
