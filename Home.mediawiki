@@ -98,40 +98,40 @@
 
 ==PRINCIPLE 2. Operable==
 ===Guideline 2.1: Keyboard access===
-[ DPUB's Keyboard Access] - [http://www.w3.org/TR/UAAG20/#gl-keyboard-access UUAG Keyboard Access]
+[https://docs.google.com/spreadsheets/d/1ZNElxkIfTD75Hb2MKShk1qWK2FvDACuesaeZuAWBoSQ/edit?usp=sharing DPUB's Keyboard Access] - [http://www.w3.org/TR/UAAG20/#gl-keyboard-access UUAG Keyboard Access]
 
 ===Guideline 2.2: Sequential navigation===
-[ DPUB's Sequential Navigation] - [http://www.w3.org/TR/UAAG20/#gl-sequential-navigation UUAG Sequential Navigation]
+[https://docs.google.com/spreadsheets/d/1pKTfLqZzoRAVpYXcFGN9joS5Vw0r0G2hxWyM_Hz5egw/edit?usp=sharing DPUB's Sequential Navigation] - [http://www.w3.org/TR/UAAG20/#gl-sequential-navigation UUAG Sequential Navigation]
 
 ===Guideline 2.3: Direct navigation and activation===
-[ DPUB's Direct Navigation and Activation] - [http://www.w3.org/TR/UAAG20/#gl-direct-navigation-and-activation UUAG Direct Navigation and Activation]
+[https://docs.google.com/spreadsheets/d/1p5m05h2b7am5r3VcN4xAuXbxwIQuVCjOhiDntyv3Fmc/edit?usp=sharing DPUB's Direct Navigation and Activation] - [http://www.w3.org/TR/UAAG20/#gl-direct-navigation-and-activation UUAG Direct Navigation and Activation]
 
 ===Guideline 2.4: Text Search===
-[ DPUB's Text Search] - [http://www.w3.org/TR/UAAG20/#gl-search-text UUAG Text Search]
+[https://docs.google.com/spreadsheets/d/1n3FZsu1ZsnCory4rg1ivFtLViOQy0wsVj9AxMFX_kYk/edit?usp=sharing DPUB's Text Search] - [http://www.w3.org/TR/UAAG20/#gl-search-text UUAG Text Search]
 
 ===Guideline 2.5: Structural navigation===
-[ DPUB's Structural Navigation] - [http://www.w3.org/TR/UAAG20/#gl-nav-structure UUAG Structural Navigation]
+[https://docs.google.com/spreadsheets/d/1d0liiYONJKMU_Yo59bOST1JE0WPTKfrVAFIXxH1BhJs/edit?usp=sharing DPUB's Structural Navigation] - [http://www.w3.org/TR/UAAG20/#gl-nav-structure UUAG Structural Navigation]
 
 ===Guideline 2.6: Event handlers===
-[ DPUB's Event Handlers] - [http://www.w3.org/TR/UAAG20/#gl-device-independent-handlers UUAG Event Handlers]
+[https://docs.google.com/spreadsheets/d/17IP-Ffu1jfPqZ6oPNa8QtXkFgM-fQJ1ZXifnAtai2Ec/edit?usp=sharing DPUB's Event Handlers] - [http://www.w3.org/TR/UAAG20/#gl-device-independent-handlers UUAG Event Handlers]
 
 ===Guideline 2.7: Preference settings===
-[ DPUB's Preference Settings] - [http://www.w3.org/TR/UAAG20/#gl-store-prefs UUAG Preference Settings]
+[https://docs.google.com/spreadsheets/d/1PZkcdDUCvlNthAq8bHg0XkqKi2gBbOxgCU0rSpkPds4/edit?usp=sharing DPUB's Preference Settings] - [http://www.w3.org/TR/UAAG20/#gl-store-prefs UUAG Preference Settings]
 
 ===Guideline 2.8: Graphical controls===
-[ DPUB's Graphical Controls] - [http://www.w3.org/TR/UAAG20/#gl-configure-controls UUAG Graphical Controls]
+[https://docs.google.com/spreadsheets/d/1Q1niYwj1ejINfvaVmNt6B9ZFy9uOEQqCWExQxHpXvPs/edit?usp=sharing DPUB's Graphical Controls] - [http://www.w3.org/TR/UAAG20/#gl-configure-controls UUAG Graphical Controls]
 
 ===Guideline 2.9: Time-independent interaction===
-[ DPUB's Time-Independent Interaction] - [http://www.w3.org/TR/UAAG20/#gl-time-independent UUAG Time-Independent Interaction]
+[https://docs.google.com/spreadsheets/d/1FgtBiw2LRC0ni1oz6PMBwv64Ibb41r5q6AVhXyqQ8UI/edit?usp=sharing DPUB's Time-Independent Interaction] - [http://www.w3.org/TR/UAAG20/#gl-time-independent UUAG Time-Independent Interaction]
 
 ===Guideline 2.10: Flashing===
-[ DPUB's Flashing] - [http://www.w3.org/TR/UAAG20/#gl-prevent-flash UUAG Flashing]
+[https://docs.google.com/spreadsheets/d/1-2JgQn2bZmMf9HC1pvQMiMgBVLrGsXmcoc3Fl2Hib9A/edit?usp=sharing DPUB's Flashing] - [http://www.w3.org/TR/UAAG20/#gl-prevent-flash UUAG Flashing]
 
 ===Guideline 2.11: Time-based media===
-[ DPUB's Time-Based Media] - [http://www.w3.org/TR/UAAG20/#gl-control-inaccessible-content UUAG Time-Based Media]
+[https://docs.google.com/spreadsheets/d/12sNmbpK3WmBufKa8j58xJmDDXKISQ6LLuZdGyAGPrj4/edit?usp=sharing DPUB's Time-Based Media] - [http://www.w3.org/TR/UAAG20/#gl-control-inaccessible-content UUAG Time-Based Media]
 
 ===Guideline 2.12: Other Input Devices===
-[ DPUB's Other Input Devices] - [http://www.w3.org/TR/UAAG20/#gl-other-devices UUAG Other Input Devices]
+[https://docs.google.com/spreadsheets/d/15qBMCVh1ZlTA0z-jF-j-3o8F9uin5tAlOrCaTg-5TLw/edit?usp=sharing DPUB's Other Input Devices] - [http://www.w3.org/TR/UAAG20/#gl-other-devices UUAG Other Input Devices]
 
 ==PRINCIPLE 3: Understandable==
 ===Guideline 3.1: Mistakes===
@@ -150,5 +150,4 @@
 ==PRINCIPLE 5: Specifications and conventions==
 ===Guideline 5.1: Follow specifications===
 [ DPUB's Specifications and Conventions] - [http://www.w3.org/TR/UAAG20/#gl-obs-env-conventions UUAG Specifications and Conventions]
-
 
