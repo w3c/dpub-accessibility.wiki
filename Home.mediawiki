@@ -135,19 +135,18 @@
 
 ==PRINCIPLE 3: Understandable==
 ===Guideline 3.1: Mistakes===
-[ DPUB's Avoiding Mistakes] - [http://www.w3.org/TR/UAAG20/#gl-avoid-mistakes UUAG Mistakes]
+[https://docs.google.com/spreadsheets/d/1xiXLPtA-eKtC55O7gMEicUgKFkOihHDKtqQO_Lkaa_Y/edit?usp=sharing DPUB's Avoiding Mistakes] - [http://www.w3.org/TR/UAAG20/#gl-avoid-mistakes UUAG Mistakes]
 
 ===Guideline 3.2: Documentation===
-[ DPUB's Documentation] - [http://www.w3.org/TR/UAAG20/#gl-doc-access-features UUAG Documentation]
+[https://docs.google.com/spreadsheets/d/1EAi00wUCFHCtg15Nwk_AoyfbYmP9a4-lebx7OPSDTf0/edit?usp=sharing DPUB's Documentation] - [http://www.w3.org/TR/UAAG20/#gl-doc-access-features UUAG Documentation]
 
 ===Guideline 3.3: Predictable===
-[ DPUB's Predictable] - [http://www.w3.org/TR/UAAG20/#gl-predictable-operation UUAG Predictable]
+[https://docs.google.com/spreadsheets/d/1QyelIKEh59E-mt3QFrRlGTBceYvrzdT2lznYz3HPC2I/edit?usp=sharing DPUB's Predictable] - [http://www.w3.org/TR/UAAG20/#gl-predictable-operation UUAG Predictable]
 
 ==PRINCIPLE 4. Programmatic access==
 ===Guideline 4.1: Assistive technology===
-[ DPUB's Assistive Technology] - [http://www.w3.org/TR/UAAG20/#gl-AT-access UUAG Assistive Technology]
+[https://docs.google.com/spreadsheets/d/1Ib8qXHv2BKtVH-8sBffDsLAjPVNoAol2aaW7CD2SLxY/edit?usp=sharing DPUB's Assistive Technology] - [http://www.w3.org/TR/UAAG20/#gl-AT-access UUAG Assistive Technology]
 
 ==PRINCIPLE 5: Specifications and conventions==
 ===Guideline 5.1: Follow specifications===
-[ DPUB's Specifications and Conventions] - [http://www.w3.org/TR/UAAG20/#gl-obs-env-conventions UUAG Specifications and Conventions]
-
+[https://docs.google.com/spreadsheets/d/1W64WWh7DCD7rt6Mvwxj5UFKeAWvhlZXUab0i7H-Vnr8/edit?usp=sharing DPUB's Specifications and Conventions] - [http://www.w3.org/TR/UAAG20/#gl-obs-env-conventions UUAG Specifications and Conventions]
