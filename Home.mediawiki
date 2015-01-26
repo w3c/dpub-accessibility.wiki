@@ -64,7 +64,7 @@
 ==Ensure that the authoring tool is accessible to authors with disabilities==
 [https://docs.google.com/spreadsheets/d/1wroDPg8F6hVW2hIGF8Zvf_bU2zAwtcMY7gStnwV-b9c/edit?usp=sharing DPUB's Section 7] - [http://www.w3.org/TR/ATAG10-TECHS/imp7 ATAG's Section 7]
 
-=UAAG 2.0 Guidelines and Principles=
+=A11Y DPUB UAAG Guidelines and Principles based on UAAG 2.0=
 ==PRINCIPLE 1: Perceivable==
 ===Guideline 1.1: Provide access to alternative content===
 [https://docs.google.com/spreadsheets/d/1vdiffnJzPeIPQHGnEj1_LeW1-gLKyxXMbU09Pld8lk4/edit?usp=sharing DPUB's Alternative Content] - [http://w3c.github.io/UAAG/UAAG20-Reference/#gl-access-alternative-content UUAG Alternative Content]
