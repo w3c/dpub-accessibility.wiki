@@ -46,26 +46,26 @@
 ===Principle A.1: Authoring tool user interfaces follow applicable accessibility guidelines===
 [http://www.w3.org/TR/ATAG20/#principle_a1 ATAG Principle A.1]
 
-==Principle A.2: Editing-views are perceivable==
+===Principle A.2: Editing-views are perceivable===
 [http://www.w3.org/TR/ATAG20/#principle_a2 ATAG Principle A.2]
 
-==Principle A.3: Editing-views are operable==
+===Principle A.3: Editing-views are operable===
 [http://www.w3.org/TR/ATAG20/#principle_a3 ATAG Principle A.3]
 
-==Principle A.4: Editing-views are understandable==
+===Principle A.4: Editing-views are understandable===
 [http://www.w3.org/TR/ATAG20/#principle_a4 ATAG Principle A.4]
 
 ==Part B: Support the production of accessible content==
-==Principle B.1: Fully automatic processes produce accessible content==
+===Principle B.1: Fully automatic processes produce accessible content===
 [http://www.w3.org/TR/ATAG20/#principle_b1 Principle B.1]
 
-==Principle B.2: Authors are supported in producing accessible content==
+===Principle B.2: Authors are supported in producing accessible content===
 [http://www.w3.org/TR/ATAG20/#principle_b2 Principle B.2]
 
-==Principle B.3: Authors are supported in improving the accessibility of existing content==
+===Principle B.3: Authors are supported in improving the accessibility of existing content===
 [http://www.w3.org/TR/ATAG20/#principle_b3 Principle B.3]
 
-==Principle B.4: Authoring tools promote and integrate their accessibility features==
+===Principle B.4: Authoring tools promote and integrate their accessibility features===
 [http://www.w3.org/TR/ATAG20/#principle_b4 Principle B.4]
 
 
