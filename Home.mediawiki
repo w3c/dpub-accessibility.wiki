@@ -59,6 +59,16 @@
 ==Principle B.1: Fully automatic processes produce accessible content==
 [http://www.w3.org/TR/ATAG20/#principle_b1 Principle B.1]
 
+==Principle B.2: Authors are supported in producing accessible content==
+[http://www.w3.org/TR/ATAG20/#principle_b2 Principle B.2]
+
+==Principle B.3: Authors are supported in improving the accessibility of existing content==
+[http://www.w3.org/TR/ATAG20/#principle_b3 Principle B.3]
+
+==Principle B.4: Authoring tools promote and integrate their accessibility features==
+[http://www.w3.org/TR/ATAG20/#principle_b4 Principle B.4]
+
+
 =A11Y DPUB UAAG Guidelines and Principles based on UAAG 2.0=
 ==PRINCIPLE 1: Perceivable==
 ===Guideline 1.1: Provide access to alternative content===
