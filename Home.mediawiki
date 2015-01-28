@@ -50,7 +50,7 @@
 [https://docs.google.com/spreadsheets/d/1rpkS0qI2epVObyN9y-H7bOpioeI5xLC6abODxnRXMlY/edit?usp=sharing DPub's Principle A.2] - [http://www.w3.org/TR/ATAG20/#principle_a2 ATAG Principle A.2]
 
 ===Principle A.3: Editing-views are operable===
-[https://docs.google.com/spreadsheets/d/1Qn9BDatg0c_5l6qnCAUCdm6jqz5JQ7DqsUmInnbZ1nM/edit?usp=sharing DPub's Principle A.e] - [http://www.w3.org/TR/ATAG20/#principle_a3 ATAG Principle A.3]
+[https://docs.google.com/spreadsheets/d/1Qn9BDatg0c_5l6qnCAUCdm6jqz5JQ7DqsUmInnbZ1nM/edit?usp=sharing DPub's Principle A.3] - [http://www.w3.org/TR/ATAG20/#principle_a3 ATAG Principle A.3]
 
 ===Principle A.4: Editing-views are understandable===
 [https://docs.google.com/spreadsheets/d/1i4OukWJv2JB9aJz_JSYUPMaC-CxLhpKUdJ7Q47c5x8w/edit?usp=sharing DPub's Principle A.4] - [http://www.w3.org/TR/ATAG20/#principle_a4 ATAG Principle A.4]
