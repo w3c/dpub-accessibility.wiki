@@ -44,29 +44,29 @@
 
 ==Part A: Make the authoring tool user interface accessible==
 ===Principle A.1: Authoring tool user interfaces follow applicable accessibility guidelines===
-[http://www.w3.org/TR/ATAG20/#principle_a1 ATAG Principle A.1]
+[https://docs.google.com/spreadsheets/d/1GrbJ_Szq9L1qTgWMibw9VpMqubwUwJOvYNXZnBcEW4w/edit?usp=sharing DPub's Principle A.1] - [http://www.w3.org/TR/ATAG20/#principle_a1 ATAG Principle A.1]
 
 ===Principle A.2: Editing-views are perceivable===
-[http://www.w3.org/TR/ATAG20/#principle_a2 ATAG Principle A.2]
+[https://docs.google.com/spreadsheets/d/1rpkS0qI2epVObyN9y-H7bOpioeI5xLC6abODxnRXMlY/edit?usp=sharing DPub's Principle A.2] - [http://www.w3.org/TR/ATAG20/#principle_a2 ATAG Principle A.2]
 
 ===Principle A.3: Editing-views are operable===
-[http://www.w3.org/TR/ATAG20/#principle_a3 ATAG Principle A.3]
+[https://docs.google.com/spreadsheets/d/1Qn9BDatg0c_5l6qnCAUCdm6jqz5JQ7DqsUmInnbZ1nM/edit?usp=sharing DPub's Principle A.e] - [http://www.w3.org/TR/ATAG20/#principle_a3 ATAG Principle A.3]
 
 ===Principle A.4: Editing-views are understandable===
-[http://www.w3.org/TR/ATAG20/#principle_a4 ATAG Principle A.4]
+[https://docs.google.com/spreadsheets/d/1i4OukWJv2JB9aJz_JSYUPMaC-CxLhpKUdJ7Q47c5x8w/edit?usp=sharing DPub's Principle A.4] - [http://www.w3.org/TR/ATAG20/#principle_a4 ATAG Principle A.4]
 
 ==Part B: Support the production of accessible content==
 ===Principle B.1: Fully automatic processes produce accessible content===
-[http://www.w3.org/TR/ATAG20/#principle_b1 Principle B.1]
+[https://docs.google.com/spreadsheets/d/1Y7UAQpeEbq2Nn64_vjfGr52Aez8oJd9wAo9AH4EsoWQ/edit?usp=sharing DPub's Principle B.1] - [http://www.w3.org/TR/ATAG20/#principle_b1 Principle B.1]
 
 ===Principle B.2: Authors are supported in producing accessible content===
-[http://www.w3.org/TR/ATAG20/#principle_b2 Principle B.2]
+[https://docs.google.com/spreadsheets/d/1dL79YDBfjQVfhEc0uJZyib6pr8qoQgygg2e71L1RIsg/edit?usp=sharing DPub's Principle B.2] - [http://www.w3.org/TR/ATAG20/#principle_b2 Principle B.2]
 
 ===Principle B.3: Authors are supported in improving the accessibility of existing content===
-[http://www.w3.org/TR/ATAG20/#principle_b3 Principle B.3]
+[https://docs.google.com/spreadsheets/d/1wroDPg8F6hVW2hIGF8Zvf_bU2zAwtcMY7gStnwV-b9c/edit?usp=sharing DPub's Principle B.3] - [http://www.w3.org/TR/ATAG20/#principle_b3 Principle B.3]
 
 ===Principle B.4: Authoring tools promote and integrate their accessibility features===
-[http://www.w3.org/TR/ATAG20/#principle_b4 Principle B.4]
+[https://docs.google.com/spreadsheets/d/1ZuvlE8zTyagmhU2yoyPbhKIVwXsG1RjGOYLRsHQ6uoI/edit?usp=sharing DPub's Principle B.4] - [http://www.w3.org/TR/ATAG20/#principle_b4 Principle B.4]
 
 
 =A11Y DPUB UAAG Guidelines and Principles based on UAAG 2.0=
