@@ -1,5 +1,6 @@
 **DRAFT**
-**This draft is heavily cloned from [Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile](http://www.w3.org/TR/mobile-accessibility-mapping/) and has not yet been polished  for digital publishing needs**
+
+**This draft is __heavily__ cloned from [Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile](http://www.w3.org/TR/mobile-accessibility-mapping/) and has not yet been polished  for digital publishing needs**
 
 Digital Publishing Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Digital Publishing
 W3C Editor's Draft 1 May 2015
@@ -12,7 +13,7 @@ Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). W3C liability, trademark an
 
 # Abstract
 
-This document, “Digital Publishing Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Digital Publishing” describes how the Web Content Accessibility Guidelines (WCAG) 2.0 [WCAG20] and its principles, guidelines, and success criteria can be applied to mobile web content, mobile web apps, native apps, and hybrid apps using web components inside native apps. It provides informative guidance, but does not set requirements. It also highlights the relevance of the User Agent Accessibility Guidelines 2.0 [UAAG20] in the mobile context.
+This document, “Digital Publishing Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Digital Publishing” describes how the Web Content Accessibility Guidelines (WCAG) 2.0 [WCAG20] and its principles, guidelines, and success criteria can be applied to the needs of the digital publishing industry. It provides informative guidance, but does not set requirements. It also highlights the relevance of the User Agent Accessibility Guidelines 2.0 [UAAG20] in the mobile context.
 
 This document is intended to become a Working Group Note and is part of a series of technical and educational documents published by the W3C Web Accessibility Initiative (WAI). 
 
@@ -20,55 +21,39 @@ This document is intended to become a Working Group Note and is part of a series
 
 This section describes the status of this document at the time of its publication. Other documents may supersede this document. A list of current W3C publications and the latest revision of this technical report can be found in the W3C technical reports index at http://www.w3.org/TR/. 
 
- This document is an Editor's Draft being developed by the Mobile Accessibility Task Force (Mobile A11Y TF) operating under the terms of its Work Statement under the joint coordination and review of the Web Content Accessibility Guidelines Working Group (WCAG WG) and the User Agent Accessibility Guidelines Working Group (UAWG), which is part of the Web Accessibility Initiative (WAI) of the World Wide Web Consortium (W3C). 
+This document is an Editor's Draft being developed by the Digital Publishing Interest Group Accessibility Task Force (DPUB A11Y TF) operating under the terms of its Work Statement. 
 
- WCAG 2.0 is a stable web standard. Comments on this document will not affect WCAG 2.0 wording. 
+WCAG 2.0 is a stable web standard. Comments on this document will not affect WCAG 2.0 wording. 
 
- Publication as an Editors' Draft does not imply endorsement by the W3C Membership. This is a draft document and may be updated, replaced or obsoleted by other documents at any time. This document should always be cited as a work in progress. 
+Publication as an Editors' Draft does not imply endorsement by the W3C Membership. This is a draft document and may be updated, replaced or obsoleted by other documents at any time. This document should always be cited as a work in progress. 
 
- This document was published by the Mobile Accessibility Task Force as an Editor's Draft. If you wish to make comments regarding this document, please send them to public-mobile-a11y-tf@w3.org (subscribe, archives). All comments are welcome. 
+**NOT TRUE JUST BOILERPLATE** This document was published by the Digital Publishing Interest Group Accessibility Task Force as an Editor's Draft. If you wish to make comments regarding this document, please send them to public-digipub-ig@w3.org. All comments are welcome. 
 
- Publication as an Editor's Draft does not imply endorsement by the W3C Membership. This is a draft document and may be updated, replaced or obsoleted by other documents at any time. It is inappropriate to cite this document as other than work in progress. 
+Publication as an Editor's Draft does not imply endorsement by the W3C Membership. This is a draft document and may be updated, replaced or obsoleted by other documents at any time. It is inappropriate to cite this document as other than work in progress. 
 
- This document was produced by a group operating under the 5 February 2004 W3C Patent Policy. W3C maintains a public list of any patent disclosures made in connection with the deliverables of the group; that page also includes instructions for disclosing a patent. An individual who has actual knowledge of a patent which the individual believes contains Essential Claim(s) must disclose the information in accordance with section 6 of the W3C Patent Policy. 
+This document was produced by a group operating under the 5 February 2004 W3C Patent Policy. W3C maintains a public list of any patent disclosures made in connection with the deliverables of the group; that page also includes instructions for disclosing a patent. An individual who has actual knowledge of a patent which the individual believes contains Essential Claim(s) must disclose the information in accordance with section 6 of the W3C Patent Policy. 
 
 This document is governed by the 1 August 2014 W3C Process Document. 
-Table of Contents
-Abstract
-Status of This Document
-Introduction
-WCAG 2.0 and Mobile Content/Applications
-Other W3C-WAI Guidelines Related to Mobile
-UAAG 2.0 and Accessible Mobile Browsers
-ATAG 2.0 and Accessible Mobile Authoring Tools
-1. Mobile accessibility considerations primarily related to Principle 1: Perceivable
-1.1 Small Screen Size
-1.2 Zoom/Magnification
-1.3 Contrast
-1.4 Non-Linear Screen Layouts
-2. Mobile accessibility considerations primarily related to Principle 2: Operable
-2.1 Keyboard Control for Touchscreen Devices
-2.2 Touch Target Size and Spacing
-2.3 Touchscreen Gestures
-2.4 Device Manipulation Gestures
-2.5 Placing buttons where they are easy to access
-3. Mobile accessibility considerations related primarily to Principle 3: Understandable
-3.1 Changing Screen Orientation (Portrait/Landscape)
-3.2 Consistent Layout
-3.3 Positioning important page elements before the page scroll
-3.4 Grouping operable elements that perform the same action
-3.5 Provide clear indication that elements are actionable
-3.6 Provide instructions for custom touchscreen and device manipulation gestures
-4. Mobile accessibility considerations related primarily to Principle 4: Robust
-4.1 Set the virtual keyboard to the type of data entry required
-4.2 Provide easy methods for data entry
-4.3 Support the characteristic properties of the platform
-A. WCAG Techniques that apply to mobile
-B. UAAG 2.0 Success Criteria that apply to mobile
-C. Acknowledgments
-D. References
-D.1 Informative references
-Introduction
+
+# Table of Contents
+
+**Add links later** 
+
+* Abstract
+* Status of This Document
+* Introduction
+** WCAG 2.0 and Digital Publishing
+** Other W3C-WAI Guidelines Related to Digital Publishing
+*** UAAG 2.0
+*** ATAG 2.0
+* 1. Digital Publishing accessibility considerations
+** These will be the list of digital publishing specific things we propose be considered by the WAI groups
+* A. WCAG Techniques that apply to digital publishing
+* B. Acknowledgments
+* C. References
+* D.1 Informative references
+
+# Introduction
 
 This document provides informative guidance (but does not set requirements) with regard to interpreting and applying Web Content Accessibility Guidelines (WCAG) 2.0 [WCAG20] to web and non-web mobile content and applications. 
 
