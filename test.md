@@ -1,53 +1,3 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile</title>
-    <meta charset='utf-8'>
-    <script src='http://www.w3.org/Tools/respec/respec-w3c-common'
-            async class='remove'></script>
-    <script class='remove'>
-      var respecConfig = {
-          specStatus:           "ED",
-          shortName:            "mobile-accessibility-mapping",
-          edDraftURI:           "http://w3c.github.io/Mobile-A11y-TF-Note/",
-		  noRecTrack:		true,
-          editors:  [
-              {
-                  name:       "Kim Patch"
-              ,   company:    "Redstart Systems"
-              ,   companyURL: "http://redstartsystems.com/"
-              },
-			  {
-                  name:       "Jeanne Spellman"
-              ,   url:        "http://orcid.org/0000-0002-9912-0189"
-              ,   company:    "W3C"
-              ,   companyURL: "http://www.w3.org/"
-              },
-			  {
-                  name:       "Kathy Wahlbin"
-              ,   company:    "Interactive Accessibility"
-              ,   companyURL: "http://www.interactiveaccessibility.com"
-              }
-          ],
-          wg:           "Mobile Accessibility Task Force",
-          wgURI:        "http://www.w3.org/WAI/GL/mobile-a11y-tf/",
-          wgPublicList: "public-mobile-a11y-tf",
-          wgPatentURI:  "http://www.w3.org/2004/01/pp-impl/32212/status",
-		  tocIntroductory:	true,
-      };
-	  
-    </script>
-  <style type="text/css">
-  div.successcriteria {
-border:solid #CCCCCC 1px;
-background:#F0F0F0;
-padding:.75em;
-margin-top:1em;
-color: black;
-}
-</style>
-  </head>
-  <body>
     <section id='abstract'>
       <p>
         This document, “Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile” describes how the Web Content Accessibility Guidelines (WCAG) 2.0 [[WCAG20]] and its principles, guidelines, and success criteria can be applied to mobile web content, mobile web apps, native apps, and hybrid apps using web components inside native apps. It provides informative guidance, but does not set requirements. It also highlights the relevance of the User Agent Accessibility Guidelines 2.0 [[UAAG20]] in the mobile context.</p>
@@ -391,5 +341,3 @@ including assistive technologies.</p>
       <dd>Joshue O'Connor (WCAG WG), NCBI Centre of Inclusive Technology</dd>
 </dl>
   </section>
-  </body>
-</html>
