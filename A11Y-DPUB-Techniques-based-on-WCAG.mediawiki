@@ -1,6 +1,6 @@
 =A11Y DPUB Techniques based on WCAG 2.0=
 
-==General==
+==General Techniques==
 [[DPUB Specific WCAG General Techniques]] - [http://www.w3.org/TR/2014/NOTE-WCAG20-TECHS-20140311/general.html WCAG General Techniques]
 
 ==HTML and XHTML Techniques==
