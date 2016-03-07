@@ -3,34 +3,47 @@
 These WCAG Techniques are currently under review by the Digital Publishing Interest Group's Accessibility Task Force. Any changes marked are a draft and are NOT approved by the DPUB Accessibility Task Force and the WCAG Working Group
 ==HTML Techniques==
 
-* H2: Combining adjacent image and text links for the same resource ''' (applicable as is)  ''' 
-* H4: Creating a logical tab order through links, form controls, and objects ''' (applicable as is)  ''' 
-* H24: Providing text alternatives for the area elements of image maps ''' (applicable as is)  ''' 
-* H25: Providing a title using the title element ''' (applicable as is)  ''' 
-* H27: Providing text and non-text alternatives for object ''' (applicable as is)  ''' 
-* H28: Providing definitions for abbreviations by using the abbr and acronym elements ''' (applicable as is)  ''' 
-* H30: Providing link text that describes the purpose of a link for anchor elements ''' (applicable as is)  ''' 
+* H2: Combining adjacent image and text links for the same resource ''' (applicable)  '''
+**Icon and link: navigation by clicking on either on the icon/ image or the link. 
+* H4: Creating a logical tab order through links, form controls, and objects ''' (applicable)  ''' 
+**Logical tab control for filling a form.
+* H24: Providing text alternatives for the area elements of image maps ''' (applicable)  ''' 
+**When clicked, detailed text can be displayed to describe the image. Can be used as an image description, larger in size than an ALT attribute.
+* H25: Providing a title using the title element ''' (applicable)  ''' 
+**Currently EPUB title element is retrived from OPF. If this element is used, part/ chapter/ section titles could be displayed/ rendered on top of each page.
+* H27: Providing text and non-text alternatives for object ''' (applicable)  ''' 
+**Text/ Non-text (Audio/Video) objects as alternatives. Important for persons with disabilities to access best alternative.
+* H28: Providing definitions for abbreviations by using the abbr and acronym elements ''' (applicable)  ''' 
+**When hovered, provides a definition of an abbreviation.
+* H30: Providing link text that describes the purpose of a link for anchor elements ''' (applicable)  ''' 
+**Link text without a title description as at H33.
 * H32: Providing submit buttons ''' (applicable as is)  ''' 
-* H33: Supplementing link text with the title attribute ''' (applicable as is)  ''' 
+* H33: Supplementing link text with the title attribute ''' (applicable)  ''' 
+**Title description for a hyperlink
 * H34: Using a Unicode right-to-left mark (RLM) or left-to-right mark (LRM) to mix text direction inline ''' (applicable as is)  ''' 
 * H35: Providing text alternatives on applet elements ''' (not applicable)  ''' 
 * H36: Using alt attributes on images used as submit buttons ''' (applicable as is)  ''' 
 * H37: Using alt attributes on omg elements ''' (applicable as is)  ''' 
 * H39: Using caption elements to associate data table captions with data tables ''' (applicable as is)  ''' 
-* H40: Using definition lists ''' (applicable as is)  ''' 
+* H40: Using definition lists ''' (applicable)  ''' 
+**Can be used as a glossary.
 * H42: Using h1-h6 to identify headings ''' (applicable as is)  ''' 
-* H43: Using id and headers attributes to associate data cells with header cells in data tables ''' (applicable as is)  ''' 
+* H43: Using id and headers attributes to associate data cells with header cells in data tables ''' (applicable)  ''' 
+**Important for accessibility - digital talking book 
 * H44: Using label elements to associate text labels with form controls ''' (applicable as is)  ''' 
 * H45: Using longdesc ''' (applicable as is)  ''' 
-* H46: Using noembed with embed ''' (applicable as is)  ''' 
+* H46: Using noembed with embed ''' (applicable)  '''
+**Fallback embeded object - noembed text description.  
 * H48: Using ol, ul and dl for lists or groups of links ''' (applicable as is)  ''' 
 * H49: Using semantic markup to mark emphasized or special text ''' (applicable as is)  ''' 
 * H51: Using table markup to present tabular information ''' (applicable as is)  ''' 
 * H53: Using the body of the object element ''' (applicable as is)  ''' 
 * H54: Using the dfn element to identify the defining instance of a word ''' (applicable as is)  ''' 
-* H56: Using the dir attribute on an inline element to resolve problems with nested directional runs ''' (applicable as is)  ''' 
+* H56: Using the dir attribute on an inline element to resolve problems with nested directional runs ''' (applicable)  ''' 
+**Direction in an inline content. Useful for multilingual text rendering.
 * H57: Using language attributes on the html element ''' (applicable as is)  ''' 
-* H58: Using language attributes to identify changes in the human language ''' (applicable as is)  ''' 
+* H58: Using language attributes to identify changes in the human language ''' (applicable)  '''
+**Blockquote languahe attribute. 
 * H59: Using the link element and navigation tools ''' (applicable as is)  ''' 
 * H60: Using the link element to link to a glossary ''' (applicable as is)  ''' 
 * H62: Using the ruby element ''' (applicable as is)  ''' 
@@ -38,13 +51,14 @@ These WCAG Techniques are currently under review by the Digital Publishing Inter
 * H64: Using the title attribute of the frame and iframe elements ''' (applicable as is)  ''' 
 * H65: Using the title attribute to identify form controls when the label element cannot be used ''' (applicable as is)  ''' 
 * H67: Using null alt text and no title attribute on img elements for images that AT should ignore ''' (applicable as is)  ''' 
-* H69: Providing heading elements at the beginning of each section of content ''' (applicable as is)  ''' 
+* H69: Providing heading elements at the beginning of each section of content ''' (applicable)  '''
+**Header/ Chapter/ Part header at the beginning of each section. 
 * H70: Using frame elements to group blocks of repeated material ''' (applicable as is)  ''' 
 * H71: Providing a description for groups of form controls using fieldset and legend elements ''' (applicable as is)  ''' 
 * H73: Using the summary attribute of the table element to give an overview of data tables ''' (applicable as is)  ''' 
 * H74: Ensuring that opening and closing tags are used according to specification ''' (applicable as is)  ''' 
 * H75: Ensuring that Web pages are well-formed ''' (applicable as is)  ''' 
-* H76: Using meta refresh to create an instant client-side redirect ''' (applicable as is)  ''' 
+* [[H76]]: Using meta refresh to create an instant client-side redirect ''' (refinement may be needed)  ''' 
 * H77: Identifying the purpose of a link using link text combined with its enclosing list item ''' (applicable as is)  ''' 
 * H78: Identifying the purpose of a link using link text combined with its enclosing paragraph ''' (applicable as is)  ''' 
 * H79: Identifying the purpose of a link using link text combined with its enclosing table cell and associated table headings ''' (applicable as is)  '''  
@@ -63,4 +77,3 @@ These WCAG Techniques are currently under review by the Digital Publishing Inter
 * H93: Ensuring that id attributes are unique on a Web page ''' (applicable as is)  '''
 * H94: Ensuring that elements do not contain duplicate attributes  ''' (applicable as is)  '''
 March 2016
-
