@@ -30,7 +30,7 @@ These WCAG Techniques are currently under review by the Digital Publishing Inter
 * G63: Providing a site map ''' (not applicable)  '''  
 * G64: Providing a Table of Contents ''' (applicable as is) ''' 
 * G65: Providing a breadcrumb trail ''' (applicable as is) ''' 
-* [[G68]]: Providing a short text alternative that describes the purpose of live audio-only and live video-only content ''' (applicable as is) '''  
+* G68: Providing a short text alternative that describes the purpose of live audio-only and live video-only content ''' (applicable as is) '''  
 * G69: Providing an alternative for time based media ''' (applicable as is) ''' 
 * G70: Providing a function to search an online dictionary ''' (applicable as is) ''' 
 * G71: Providing a help link on every Web page ''' (not applicable)  ''' 
