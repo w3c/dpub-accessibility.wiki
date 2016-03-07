@@ -1,0 +1,4 @@
+= G133: Providing a checkbox on the first page of a multipart form that allows users to ask for longer session time limit or no session time limit=
+
+Comments:
+This is relevant to Digital Publishing.  This may require a use case for test taking? adjustable time limits set by administration.
