@@ -1,1 +1,1 @@
-[[A11Y-DPUB-Techniques-based-on-WCAG]]
+[[A11Y DPUB Techniques based on WCAG]]
