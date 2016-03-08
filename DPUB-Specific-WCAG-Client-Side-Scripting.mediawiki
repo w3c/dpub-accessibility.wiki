@@ -1,0 +1,54 @@
+[[A11Y DPUB Techniques based on WCAG]] > DPUB Specific WCAG Client Side Scripting
+
+These WCAG Techniques are currently under review by the Digital Publishing Interest Group's Accessibility Task Force. Any changes marked are a draft and are NOT approved by the DPUB Accessibility Task Force and the WCAG Working Group
+==DPUB Specific WCAG Client Side Scripting==
+
+{| class="wikitable"
+|-
+! Technique !! Applies to DPUB !! Comments 
+|-
+|SCR01: Allowing the user to extend the default time limit || Applicable || TestTaking issues need to be addressed. Definitely for readers/clients, not sure if applicable for content.
+|-
+|SCR02: Using redundant keyboard and mouse event handlers || Applicable || also more for clients, but also within content for highliighting/bookmarkinng etc.
+|-
+|SCR14: Using scripts to make nonessential alerts optional || Applicable || Test taking warning, asides, etc... Having a hard time thinkinng of a use case; might be no.
+|-
+|SCR16: Providing a script that warns the user a time limit is about to expire || Applicable || applicable for reader/client, possible for content as well
+|-
+|SCR18: Providing client-side validation and alert || Applicable || for reader/client
+|-
+|SCR19: Using an onchange event on a select element without causing a change of context || Applicable || if there is dynamically updating content
+|-
+|SCR20: Using both keyboard and other device-specific functions || Applicable || reader/client, but content must support
+|-
+|SCR21: Using functions of the Document Object Model (DOM) to add content to a page || Applicable || this seems too web-specific, thoough the general concept seems applicable.
+|-
+|SCR22: Using scripts to control blinking and stop it in five seconds or less || Applicable || I think blinking content should prohibited. Would a Dpub contain it anyway? If so, we shoould discuss. Didn't want to say no outright yet though.
+|-
+|SCR24: Using progressive enhancement to open new windows on user request || Not Applicable || too web-specific. Though new windows should be generated, I don't think this is about progressive enhancement for DPUB.
+|-
+|SCR26: Inserting dynamic content into the Document Object Model immediately following its trigger element || Applicable || Assuminng this occurs in DPUB documents.
+|-
+|[[SCR27]]: Reordering page sections using the Document Object Model || Applicable || Log in to book as Teacher/Student.  Need use case for DPUB
+|-
+|SCR28: Using an expandable and collapsible menu to bypass block of content || Applicable || 
+|-
+|SCR29: Adding keyboard-accessible actions to static HTML elements || Applicable || 
+|-
+|SCR30: Using scripts to change the link text || Not Applicable || 
+|-
+|SCR31: Using script to change the background color or border of the element with focus || Applicable || Readder/client providing user connntrol of colors?
+|-
+|SCR32: Providing client-side validation and adding error text via the DOM || Applicable || 
+|-
+|SCR33: Using script to scroll content, and providing a mechanism to pause it || Applicable || reader/client controlled
+|-
+|SCR34: Calculating size and position in a way that scales with text size || Applicable || 
+|-
+|SCR35: Making actions keyboard accessible by using the onclick event of anchors and buttons || Applicable || too web specific, but conncept makes sense for interactive content.
+|-
+|SCR36: Providing a mechanism to allow users to display moving, scrolling, or auto-updating text in a static window or area || Applicable || reader/client featurre
+|-
+|SCR37: Creating Custom Dialogs in a Device Independent Way || Applicable || 
+|}
+April 2016
