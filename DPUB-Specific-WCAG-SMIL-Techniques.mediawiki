@@ -1,0 +1,26 @@
+[[A11Y DPUB Techniques based on WCAG]] > DPUB Specific WCAG SMIL Techniques
+
+These WCAG Techniques are currently under review by the Digital Publishing Interest Group's Accessibility Task Force. Any changes marked are a draft and are NOT approved by the DPUB Accessibility Task Force and the WCAG Working Group
+==SMIL Techniques==
+
+{| class="wikitable"
+|-
+! Technique !! Applies to DPUB !! Comments 
+|-
+|SM1: Adding extended audio description in SMIL 1.0 || Applicable || [http://www.idpf.org/epub/30/spec/epub30-mediaoverlays.html#sec-smil-smil-elem] for more info about these
+|-
+|SM2: Adding extended audio description in SMIL 2.0 || Applicable || 
+|-
+|SM6: Providing audio description in SMIL 1.0 || Applicable || 
+|-
+|SM7: Providing audio description in SMIL 2.0 || Applicable || 
+|-
+|SM11: Providing captions through synchronized text streams in SMIL 1.0 || Applicable || 
+|-
+|SM12: Providing captions through synchronized text streams in SMIL 2.0 || Applicable || 
+|-
+|SM13: Providing sign language interpretation through synchronized video streams in SMIL 1.0 || Applicable || 
+|-
+|SM14: Providing sign language interpretation through synchronized video streams in SMIL 2.0 || Applicable || 
+|}
+April 2016
