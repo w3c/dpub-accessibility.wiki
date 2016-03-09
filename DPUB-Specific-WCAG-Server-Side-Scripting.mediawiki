@@ -5,16 +5,16 @@ These WCAG Techniques are currently under review by the Digital Publishing Inter
 
 {| class="wikitable"
 |-
-! Technique !! Applies to DPUB !! Comments 
+! Technique !! Applies to DPUB !! Owner !! Comments 
 |-
-|SVR1: Implementing automatic redirects on the server side instead of on the client side || Applicable || I'm unsure of the use of server-side technologies in digital publishing. I know there are readers/and books which take advantage of a remote connection for authentication / settings / DRM (eg Adobe Digital Editions), but do those us standard server-sde techniques? Will ask an expert.
+|SVR1: Implementing automatic redirects on the server side instead of on the client side || Yes || A11Y Meeting 4/24/15 || I'm unsure of the use of server-side technologies in digital publishing. I know there are readers/and books which take advantage of a remote connection for authentication / settings / DRM (eg Adobe Digital Editions), but do those us standard server-sde techniques? Will ask an expert.
 |-
-|SVR2: Using .htaccess to ensure that the only way to access non-conforming content is from conforming content || Applicable || Same as above, we will need to reach out to an expert.
+|SVR2: Using .htaccess to ensure that the only way to access non-conforming content is from conforming content || Yes || A11Y Meeting 4/24/15  || Same as above, we will need to reach out to an expert.
 |-
-|SVR3: Using HTTP referer to ensure that the only way to access non-conforming content is from conforming content || Applicable || Same as above, we will need to reach out to an expert.
+|SVR3: Using HTTP referer to ensure that the only way to access non-conforming content is from conforming content || Yes || A11Y Meeting 4/24/15  || Same as above, we will need to reach out to an expert.
 |-
-|SVR4: Allowing users to provide preferences for the display of conforming alternate versions || Applicable || Same as above, we will need to reach out to an expert.
+|SVR4: Allowing users to provide preferences for the display of conforming alternate versions || Yes || A11Y Meeting 4/24/15  || Same as above, we will need to reach out to an expert.
 |-
-|SVR5: Specifying the default language in the HTTP header || Applicable || Same as above, we will need to reach out to an expert.
+|SVR5: Specifying the default language in the HTTP header || Yes || A11Y Meeting 4/24/15  || Same as above, we will need to reach out to an expert.
 |}
 March 2016
