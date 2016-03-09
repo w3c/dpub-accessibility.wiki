@@ -5,12 +5,12 @@ These WCAG Techniques are currently under review by the Digital Publishing Inter
 
 {| class="wikitable"
 |-
-! Technique !! Applies to DPUB !! Comments 
+! Technique !! Applies to DPUB !! Owner !! Comments 
 |-
-|T1: Using standard text formatting conventions for paragraphs || Applicable || for all the points: i don't understand well, plain text don't permit to use formatting ot headings. Or we mean plain text with markup?
+|T1: Using standard text formatting conventions for paragraphs || Yes || Livio || for all the points: i don't understand well, plain text don't permit to use formatting ot headings. Or we mean plain text with markup?
 |-
-|T2: Using standard text formatting conventions for lists || Applicable || for all the points: i don't understand well, plain text don't permit to use formatting ot headings. Or we mean plain text with markup?
+|T2: Using standard text formatting conventions for lists || Yes || Livio || for all the points: i don't understand well, plain text don't permit to use formatting ot headings. Or we mean plain text with markup?
 |-
-|T3: Using standard text formatting conventions for headings || Applicable || for all the points: i don't understand well, plain text don't permit to use formatting ot headings. Or we mean plain text with markup?
+|T3: Using standard text formatting conventions for headings || Yes || Livio || for all the points: i don't understand well, plain text don't permit to use formatting ot headings. Or we mean plain text with markup?
 |}
 March 2016
