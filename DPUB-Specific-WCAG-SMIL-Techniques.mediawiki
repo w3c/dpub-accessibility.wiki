@@ -3,11 +3,13 @@
 These WCAG Techniques are currently under review by the Digital Publishing Interest Group's Accessibility Task Force. Any changes marked are a draft and are NOT approved by the DPUB Accessibility Task Force and the WCAG Working Group
 ==SMIL Techniques==
 
+http://www.idpf.org/epub/30/spec/epub30-mediaoverlays.html#sec-smil-smil-elem for more info about these
+
 {| class="wikitable"
 |-
 ! Technique !! Applies to DPUB !! Comments 
 |-
-|SM1: Adding extended audio description in SMIL 1.0 || Applicable || [http://www.idpf.org/epub/30/spec/epub30-mediaoverlays.html#sec-smil-smil-elem] for more info about these
+|SM1: Adding extended audio description in SMIL 1.0 || Applicable || 
 |-
 |SM2: Adding extended audio description in SMIL 2.0 || Applicable || 
 |-
