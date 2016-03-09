@@ -1,0 +1,82 @@
+[[A11Y DPUB Techniques based on WCAG]] > DPUB Specific WCAG Flash Techniques
+
+These WCAG Techniques are currently under review by the Digital Publishing Interest Group's Accessibility Task Force. Any changes marked are a draft and are NOT approved by the DPUB Accessibility Task Force and the WCAG Working Group
+==Flash Techniques==
+
+{| class="wikitable"
+|-
+! Technique !! Applies to DPUB !! Owner !! Comments 
+|-
+|FLASH1: Setting the name property for a non-text object || Yes || Livio || 
+|-
+|FLASH2: Setting the description property for a non-text object in Flash || Yes || Livio || 
+|-
+|FLASH3: Marking objects in Flash so that they can be ignored by AT || Yes || Livio || 
+|-
+|FLASH4: Providing submit buttons in Flash || Yes || Livio || 
+|-
+|FLASH5: Combining adjacent image and text buttons for the same resource || Yes || Livio || 
+|-
+|FLASH6: Creating accessible hotspots using invisible buttons || Yes || Livio || 
+|-
+|FLASH7: Using scripting to change control labels || Yes || Livio || 
+|-
+|FLASH8: Adding a group name to the accessible name of a form control || Yes || Livio || 
+|-
+|FLASH9: Applying captions to prerecorded synchronized media || Yes || Livio || 
+|-
+|FLASH10: Indicating required form controls in Flash || Yes || Livio || 
+|-
+|FLASH11: Providing a longer text description of an object || Yes || Livio || 
+|-
+|FLASH12: Providing client-side validation and adding error text via the accessible description || Yes || Livio || 
+|-
+|FLASH13: Using HTML language attributes to specify language in Flash content || Yes || Livio || 
+|-
+|FLASH14: Using redundant keyboard and mouse event handlers in Flash || Yes || Livio || 
+|-
+|FLASH15: Using the tabIndex property to specify a logical reading order and a logical tab order in Flash || Yes || Livio || 
+|-
+|FLASH16: Making actions keyboard accessible by using the click event on standard components || Yes || Livio || 
+|-
+|FLASH17: Providing keyboard access to a Flash object and avoiding a keyboard trap || Yes || Livio || 
+|-
+|FLASH18: Providing a control to turn off sounds that play automatically in Flash || Yes || Livio || 
+|-
+|FLASH19: Providing a script that warns the user a time limit is about to expire and provides a way to extend it || Yes || Livio || 
+|-
+|FLASH20: Reskinning Flash components to provide highly visible focus indication || Yes || Livio || 
+|-
+|FLASH21: Using the DataGrid component to associate column headers with cells || Yes || Livio || 
+|-
+|FLASH22: Adding keyboard-accessible actions to static elements || Yes || Livio || 
+|-
+|FLASH23: Adding summary information to a DataGrid || Yes || Livio || 
+|-
+|FLASH24: Allowing the user to extend the default time limit || Yes || Livio || 
+|-
+|FLASH25: Labeling a form control by setting its accessible name || Yes || Livio || 
+|-
+|FLASH26: Applying audio descriptions to Flash video || Yes || Livio || 
+|-
+|FLASH27: Providing button labels that describe the purpose of a button || Yes || Livio || 
+|-
+|FLASH28: Providing text alternatives for ASCII art, emoticons, and leetspeak in Flash || Yes || Livio || 
+|-
+|FLASH29: Setting the label property for form components || Yes || Livio || 
+|-
+|FLASH30: Specifying accessible names for image buttons || Yes || Livio || 
+|-
+|FLASH31: Specifying caption text for a DataGrid || Yes || Livio || 
+|-
+|FLASH32: Using auto labeling to associate text labels with form controls || Yes || Livio || 
+|-
+|FLASH33: Using relative values for Flash object dimensions || Yes || Livio || 
+|-
+|FLASH34: Turning off sounds that play automatically when an assistive technology is detected || Yes || Livio || 
+|-
+|FLASH35: Using script to scroll Flash content, and providing a mechanism to pause it || Yes || Livio || 
+|-
+|FLASH36: Using scripts to control blinking and stop it in five seconds or less || Yes || Livio || 
+|}
+March 2016
