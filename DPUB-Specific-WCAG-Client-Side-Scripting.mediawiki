@@ -51,4 +51,4 @@ These WCAG Techniques are currently under review by the Digital Publishing Inter
 |-
 |SCR37: Creating Custom Dialogs in a Device Independent Way || Applicable || 
 |}
-April 2016
+March 2016
