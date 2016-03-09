@@ -52,3 +52,4 @@ These WCAG Techniques are currently under review by the Digital Publishing Inter
 |C30: Using CSS to replace text with images of text and providing user interface controls to switch|| Not Applicable || ? Unclear what this means
 |-
 |}
+March 2016
