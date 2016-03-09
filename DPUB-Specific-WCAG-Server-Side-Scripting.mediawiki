@@ -1,0 +1,20 @@
+[[A11Y DPUB Techniques based on WCAG]] > DPUB Specific WCAG Server Side Scripting
+
+These WCAG Techniques are currently under review by the Digital Publishing Interest Group's Accessibility Task Force. Any changes marked are a draft and are NOT approved by the DPUB Accessibility Task Force and the WCAG Working Group
+==DPUB Specific WCAG Server Side Scripting==
+
+{| class="wikitable"
+|-
+! Technique !! Applies to DPUB !! Comments 
+|-
+|SVR1: Implementing automatic redirects on the server side instead of on the client side || Applicable || I'm unsure of the use of server-side technologies in digital publishing. I know there are readers/and books which take advantage of a remote connection for authentication / settings / DRM (eg Adobe Digital Editions), but do those us standard server-sde techniques? Will ask an expert.
+|-
+|SVR2: Using .htaccess to ensure that the only way to access non-conforming content is from conforming content || Applicable || Same as above, we will need to reach out to an expert.
+|-
+|SVR3: Using HTTP referer to ensure that the only way to access non-conforming content is from conforming content || Applicable || Same as above, we will need to reach out to an expert.
+|-
+|SVR4: Allowing users to provide preferences for the display of conforming alternate versions || Applicable || Same as above, we will need to reach out to an expert.
+|-
+|SVR5: Specifying the default language in the HTTP header || Applicable || Same as above, we will need to reach out to an expert.
+|}
+April 2016
