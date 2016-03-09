@@ -6,297 +6,306 @@ These WCAG Techniques are currently under review by the Digital Publishing Inter
 
 {| class="wikitable"
 |-
-! Technique !! Applies to DPUB !! Comments 
+! Technique !! Applies to DPUB !! Owner !! Comments 
 |-
-|G1: Adding a link at the top of each page that goes directly to the main content area || Not applicable ||
+|G1: Adding a link at the top of each page that goes directly to the main content area || Not applicable || George & Charles ||
 |-
-|G4: Allowing the content to be paused and restarted from where it was paused || Applicable ||
+|G4: Allowing the content to be paused and restarted from where it was paused || Yes || George & Charles ||
 |-
-|G5: Allowing users to complete an activity without any time limit || Applicable ||
+|G5: Allowing users to complete an activity without any time limit || Yes || George & Charles ||
 |-
-|G8: Providing a movie with extended audio descriptions  || Applicable ||
+|G8: Providing a movie with extended audio descriptions  || Yes || George & Charles ||
 |-
-|G9: Creating captions for live synchronized media || Not Applicable ||
+|G9: Creating captions for live synchronized media || Not Applicable || George & Charles ||
 |-
-|G10: Creating components using a technology that supports the accessibility API features of the platforms on which the user agents will be run to expose the names and roles, allow user-settable properties to be directly set, and provide notification of changes  || Applicable ||
+|G10: Creating components using a technology that supports the accessibility API features of the platforms on which the user agents will be run to expose the names and roles, allow user-settable properties to be directly set, and provide notification of changes  || Yes || George & Charles ||
 |-
-|G11: Creating content that blinks for less than 5 seconds  || Applicable ||
+|G11: Creating content that blinks for less than 5 seconds  || Yes || George & Charles ||
 |-
-|G13: Describing what will happen before a change to a form control that causes a change of context to occur is made  || Applicable ||
+|G13: Describing what will happen before a change to a form control that causes a change of context to occur is made  || Applicable || George & Charles ||
 |-
-|G14: Ensuring that information conveyed by color differences is also available in text  || Applicable ||
+|G14: Ensuring that information conveyed by color differences is also available in text  || Yes || George & Charles ||
 |-
-|G15: Using a tool to ensure that content does not violate the general flash threshold or red flash threshold  || Applicable ||
+|G15: Using a tool to ensure that content does not violate the general flash threshold or red flash threshold  || Yes || George & Charles ||
 |-
-|G17: Ensuring that a contrast ratio of at least 7:1 exists between text (and images of text) and background behind the text  || Applicable ||
+|G17: Ensuring that a contrast ratio of at least 7:1 exists between text (and images of text) and background behind the text  || Yes || George & Charles ||
 |-
-|G18: Ensuring that a contrast ratio of at least 4.5:1 exists between text (and images of text) and background behind the text  || Applicable ||
+|G18: Ensuring that a contrast ratio of at least 4.5:1 exists between text (and images of text) and background behind the text  || Yes || George & Charles ||
 |-
-|G19: Ensuring that no component of the content flashes more than three times in any 1-second period  || Applicable ||
+|G19: Ensuring that no component of the content flashes more than three times in any 1-second period  || Yes || George & Charles ||
 |-
-|G21: Ensuring that users are not trapped in content  || Applicable ||
+|G21: Ensuring that users are not trapped in content  || Yes || George & Charles ||
 |-
-|G53: Identifying the purpose of a link using link text combined with the text of the enclosing sentence || Applicable ||
+|G53: Identifying the purpose of a link using link text combined with the text of the enclosing sentence || Yes || George & Charles ||
 |-
-|G54: Including a sign language interpreter in the video stream|| Applicable || ePub 3.1 requirement for sign language & Text sync
+|G54: Including a sign language interpreter in the video stream|| Yes ||  George & Charles ||ePub 3.1 requirement for sign language & Text sync
 |-
-|G55: Linking to definitions || Applicable || dictionary spec. 
+|G55: Linking to definitions || Yes || George & Charles ||dictionary spec. 
 |-
-|G56: Mixing audio files so that non-speech sounds are at least 20 decibels lower than the speech audio content || Applicable ||
+|G56: Mixing audio files so that non-speech sounds are at least 20 decibels lower than the speech audio content || Yes || George & Charles ||
 |-
-|G57: Ordering the content in a meaningful sequence || Applicable ||
+|G57: Ordering the content in a meaningful sequence || Yes || George & Charles ||
 |-
-|G58: Placing a link to the alternative for time-based media immediately next to the non-text content || Applicable ||
+|G58: Placing a link to the alternative for time-based media immediately next to the non-text content || Yes || George & Charles ||
 |-
-|G59: Placing the interactive elements in an order that follows sequences and relationships within the content || Applicable ||
+|G59: Placing the interactive elements in an order that follows sequences and relationships within the content || Yes || George & Charles ||
 |-
-|G60: Playing a sound that turns off automatically within three seconds || Applicable ||
+|G60: Playing a sound that turns off automatically within three seconds || Yes || George & Charles ||
 |-
-|G61: Presenting repeated components in the same relative order each time they appear || Applicable as is ||
+|G61: Presenting repeated components in the same relative order each time they appear || Yes || George & Charles ||
 |-
-|G62: Providing a glossary || Applicable || Not absolutely necessary but would be alright 
+|G62: Providing a glossary || Yes || George & Charles || Not absolutely necessary but would be alright 
 |-
-|G63: Providing a site map || Applicable || 
+|G63: Providing a site map || Yes ||  George & Charles ||
 |-
-|G64: Providing a Table of Contents || Applicable ||
+|G64: Providing a Table of Contents || Yes || George & Charles ||
 |-
-|G65: Providing a breadcrumb trail || Applicable ||
+|G65: Providing a breadcrumb trail || Yes || George & Charles ||
 |-
-|G68: Providing a short text alternative that describes the purpose of live audio-only and live video-only content || Applicable || 
+|G68: Providing a short text alternative that describes the purpose of live audio-only and live video-only content || Yes ||  George & Charles ||
 |-
-|G69: Providing an alternative for time based media || Applicable ||
+|G69: Providing an alternative for time based media || Yes || George & Charles ||
 |-
-|G70: Providing a function to search an online dictionary || Applicable ||
+|G70: Providing a function to search an online dictionary || Yes || George & Charles ||
 |-
-|G71: Providing a help link on every Web page ''' (not applicable)  ''' 
+|G71: Providing a help link on every Web page || Not Applicable|| George & Charles ||
 |-
-|G73: Providing a long description in another location with a link to it that is immediately adjacent to the non-text content || Applicable ||
+|G73: Providing a long description in another location with a link to it that is immediately adjacent to the non-text content || Yes || George & Charles ||
 |-
-|G74: Providing a long description in text near the non-text content, with a reference to the location of the long description in the short description || Applicable ||
+|G74: Providing a long description in text near the non-text content, with a reference to the location of the long description in the short description || Yes || George & Charles ||
 |-
-|G75: Providing a mechanism to postpone any updating of content || Applicable ||
+|G75: Providing a mechanism to postpone any updating of content || Yes || George & Charles ||
 |-
-|G76: Providing a mechanism to request an update of the content instead of updating automatically || Applicable || Could be a live Doc. update whole book 
+|G76: Providing a mechanism to request an update of the content instead of updating automatically || Yes || George & Charles || Could be a live Doc. update whole book 
 |-
-|G78: Providing a second, user-selectable, audio track that includes audio descriptions || Applicable ||
+|G78: Providing a second, user-selectable, audio track that includes audio descriptions || Yes || George & Charles ||
 |-
-|G79: Providing a spoken version of the text || Applicable ||
+|G79: Providing a spoken version of the text || Yes || George & Charles ||
 |-
-|G80: Providing a submit button to initiate a change of context || Applicable ||
+|G80: Providing a submit button to initiate a change of context || Yes || George & Charles ||
 |-
-|G81: Providing a synchronized video of the sign language interpreter that can be displayed in a different viewport or overlaid on the image by the player  || Applicable ||
+|G81: Providing a synchronized video of the sign language interpreter that can be displayed in a different viewport or overlaid on the image by the player  || Yes || George & Charles ||
 |-
-|G82: Providing a text alternative that identifies the purpose of the non-text content  || Applicable ||
+|G82: Providing a text alternative that identifies the purpose of the non-text content  || Yes || George & Charles ||
 |-
-|G83: Providing text descriptions to identify required fields that were not completed || Applicable ||
+|G83: Providing text descriptions to identify required fields that were not completed || Yes || George & Charles ||
 |-
-|G84: Providing a text description when the user provides information that is not in the list of allowed values || Applicable ||
+|G84: Providing a text description when the user provides information that is not in the list of allowed values || Yes || George & Charles ||
 |-
-|G85: Providing a text description when user input falls outside the required format or values || Applicable ||
+|G85: Providing a text description when user input falls outside the required format or values || Yes || George & Charles ||
 |-
-|G86: Providing a text summary that requires reading ability less advanced than the upper secondary education level || Applicable ||
+|G86: Providing a text summary that requires reading ability less advanced than the upper secondary education level || Yes || George & Charles ||
 |-
-|G87: Providing closed captions || Applicable ||
+|G87: Providing closed captions || Yes || George & Charles ||
 |-
-|G88: Providing descriptive titles for Web pages || Applicable ||  Title/chapter of page etc.. 
+|G88: Providing descriptive titles for Web pages || Yes || George & Charles ||  Title/chapter of page etc.. 
 |-
-|G89: Providing expected data format and example || Applicable ||
+|G89: Providing expected data format and example || Yes || George & Charles ||
 |-
-|G90: Providing keyboard-triggered event handlers || Applicable ||
+|G90: Providing keyboard-triggered event handlers || Yes || George & Charles ||
 |-
-|G91: Providing link text that describes the purpose of a link || Applicable || 
+|G91: Providing link text that describes the purpose of a link || Yes ||  George & Charles ||
 |-
-|G92: Providing long description for non-text content that serves the same purpose and presents the same information || Applicable || 
+|G92: Providing long description for non-text content that serves the same purpose and presents the same information || Yes || George & Charles ||
 |-
-|G93: Providing open (always visible) captions || Applicable || 
+|G93: Providing open (always visible) captions || Yes || George & Charles || 
 |-
-|G94: Providing short text alternative for non-text content that serves the same purpose and presents the same information as the non-text content || Applicable || 
+|G94: Providing short text alternative for non-text content that serves the same purpose and presents the same information as the non-text content || Yes ||  George & Charles ||
 |-
-|G95: Providing short text alternatives that provide a brief description of the non-text content || Applicable ||
+|G95: Providing short text alternatives that provide a brief description of the non-text content || Yes || George & Charles ||
 |-
-|G96: Providing textual identification of items that otherwise rely only on sensory information to be understood  || Applicable ||
+|G96: Providing textual identification of items that otherwise rely only on sensory information to be understood  || Yes || George & Charles ||
 |-
-|G97: Providing the first use of an abbreviation immediately before or afterfollowing the expanded form || Applicable || NORMAL writing style etc.. 
+|G97: Providing the first use of an abbreviation immediately before or afterfollowing the expanded form || Yes || George & Charles || NORMAL writing style etc.. 
 |-
-|G98: Providing the ability for the user to review and correct answers before submitting || Applicable ||
+|G98: Providing the ability for the user to review and correct answers before submitting || Yes || George & Charles ||
 |-
-|G99: Providing the ability to recover deleted information || Applicable ||
+|G99: Providing the ability to recover deleted information || Yes || George & Charles ||
 |-
-|G100: Providing a short text alternative which is the accepted name or a descriptive name of the non-text content || Applicable ||
+|G100: Providing a short text alternative which is the accepted name or a descriptive name of the non-text content || Yes || George & Charles ||
 |-
-|G101: Providing the definition of a word or phrase used in an unusual or restricted way || Applicable ||
+|G101: Providing the definition of a word or phrase used in an unusual or restricted way || Yes || George & Charles ||
 |-
-|G102: Providing the expansion or explanation of an abbreviation || Applicable ||
+|G102: Providing the expansion or explanation of an abbreviation || Yes || George & Charles ||
 |-
-|G103: Providing visual illustrations, pictures, and symbols to help explain ideas, events, and processes || Applicable ||
+|G103: Providing visual illustrations, pictures, and symbols to help explain ideas, events, and processes || Yes || George & Charles ||
 |-
-|G105: Saving data so that it can be used after a user re-authenticates || Applicable ||
+|G105: Saving data so that it can be used after a user re-authenticates || Yes || George & Charles ||
 |-
-|G107: Using "activate" rather than "focus" as a trigger for changes of context || Applicable ||
+|G107: Using "activate" rather than "focus" as a trigger for changes of context || Yes || George & Charles ||
 |-
-|G108: Using markup features to expose the name and role, allow user-settable properties to be directly set, and provide notification of changes || Applicable ||
+|G108: Using markup features to expose the name and role, allow user-settable properties to be directly set, and provide notification of changes || Yes || George & Charles ||
 |-
-|G110: Using an instant client-side redirect || Applicable ||
+|G110: Using an instant client-side redirect || Yes || George & Charles ||
 |-
-|G111: Using color and pattern || Applicable ||
+|G111: Using color and pattern || Yes || George & Charles ||
 |-
-|G112: Using inline definitions || Applicable ||
+|G112: Using inline definitions || Yes || George & Charles ||
 |-
-|G115: Using semantic elements to mark up structure || Applicable ||
+|G115: Using semantic elements to mark up structure || Yes || George & Charles ||
 |-
-|G117: Using text to convey information that is conveyed by variations in presentation of text || Applicable || italics / Bold etc... 
+|G117: Using text to convey information that is conveyed by variations in presentation of text || Yes || George & Charles || italics / Bold etc... 
 |-
-|G120: Providing the pronunciation immediately following the word || Applicable ||
+|G120: Providing the pronunciation immediately following the word || Yes || George & Charles ||
 |-
-|G121: Linking to pronunciations || Applicable ||
+|G121: Linking to pronunciations || Yes || Deborah ||
 |-
-|G123: Adding a link at the beginning of a block of repeated content to go to the end of the block || Applicable || example 2 in wcag techniques is a book -related example
+|G123: Adding a link at the beginning of a block of repeated content to go to the end of the block || Yes || Deborah || example 2 in wcag techniques is a book -related example
 |-
-|G124: Adding links at the top of the page to each area of the content || Applicable ||
+|G124: Adding links at the top of the page to each area of the content || Yes || Deborah ||
 |-
-|G125: Providing links to navigate to related Web pages || Applicable ||
+|G125: Providing links to navigate to related Web pages || Yes || Deborah ||
 |-
-|G126: Providing a list of links to all other Web pages || Applicable ||
+|G126: Providing a list of links to all other Web pages || Yes || Deborah ||
 |-
-|G127: Identifying a Web page's relationship to a larger collection of Web pages || Applicable || example 3 is a book example
+|G127: Identifying a Web page's relationship to a larger collection of Web pages || Yes || Deborah || example 3 is a book example
 |-
-|G128: Indicating current location within navigation bars || Applicable ||
+|G128: Indicating current location within navigation bars || Yes || Deborah ||
 |-
-|G130: Providing descriptive headings || Applicable ||
+|G130: Providing descriptive headings || Yes || Deborah ||
 |-
-|G131: Providing descriptive labels || Applicable ||
+|G131: Providing descriptive labels || Yes || a11y meeting 4/2 ||
 |-
-|G133: Providing a checkbox on the first page of a multipart form that allows users to ask for longer session time limit or no session time limit || Applicable || DPUB use-case may be needed) This may require a use case for test taking? adjustable time limits set by administration.
+|G133: Providing a checkbox on the first page of a multipart form that allows users to ask for longer session time limit or no session time limit || Yes || Deborah || DPUB use-case may be needed) This may require a use case for test taking? adjustable time limits set by administration.
 |-
-|G134: Validating Web pages || Applicable ||
+|G134: Validating Web pages || Yes || Deborah ||
 |-
-|G135: Using the accessibility API features of a technology to expose names and roles, to allow user-settable properties to be directly set, and to provide notification of changes || Applicable ||
+|G135: Using the accessibility API features of a technology to expose names and roles, to allow user-settable properties to be directly set, and to provide notification of changes || Yes || Deborah ||
 |-
-|G136: Providing a link at the beginning of a nonconforming Web page that points to a conforming alternate version || Applicable |||-
-| G138: Using semantic markup whenever color cues are used || Applicable ||
+|G136: Providing a link at the beginning of a nonconforming Web page that points to a conforming alternate version || Yes || Liam ||
 |-
-|G139: Creating a mechanism that allows users to jump to errors|| Applicable || DPUB use-case may be needed)
+| G138: Using semantic markup whenever color cues are used || Yes || Liam ||
 |-
-|G140: Separating information and structure from presentation to enable different presentations || Applicable ||
+|G139: Creating a mechanism that allows users to jump to errors|| Yes || a11y meeting 4/2 || DPUB use-case may be needed)
 |-
-|G141: Organizing a page using headings || Applicable ||
+|G140: Separating information and structure from presentation to enable different presentations || Yes || Deborah ||
 |-
-|G142: Using a technology that has commonly-available user agents that support zoom || Applicable || the ebook reading device should provide for this
+|G141: Organizing a page using headings || Applicable || Liam ||
 |-
-|[[G143]]: Providing a text alternative that describes the purpose of the CAPTCHA || Refinement may be needed ||
+|G142: Using a technology that has commonly-available user agents that support zoom || Yes || Deborah || the ebook reading device should provide for this
 |-
-|[[G144]]: Ensuring that the Web Page contains another CAPTCHA serving the same purpose using a different modality || Refinement may be needed ||
+|[[G143]]: Providing a text alternative that describes the purpose of the CAPTCHA || Refinement may be needed || a11y meeting 4/2 ||
 |-
-|G145: Ensuring that a contrast ratio of at least 3:1 exists between text (and images of text) and background behind the text  || Applicable ||
+|[[G144]]: Ensuring that the Web Page contains another CAPTCHA serving the same purpose using a different modality || Refinement may be needed || a11y meeting 4/2 ||
 |-
-|G146: Using liquid layout || Applicable ||
+|G145: Ensuring that a contrast ratio of at least 3:1 exists between text (and images of text) and background behind the text  || Yes || Deborah ||
 |-
-|G148: Not specifying background color, not specifying text color, and not using technology features that change those defaults  || Applicable || the ebook reading device should provide for this
+|G146: Using liquid layout || Yes || Liam ||
 |-
-|G149: Using user interface components that are highlighted by the user agent when they receive focus  || Applicable ||
+|G148: Not specifying background color, not specifying text color, and not using technology features that change those defaults  || Yes || Liam || the ebook reading device should provide for this
 |-
-|G150: Providing text based alternatives for live audio-only content || Applicable ||
+|G149: Using user interface components that are highlighted by the user agent when they receive focus  || Yes || Deborah ||
 |-
-|G151: Providing a link to a text transcript of a prepared statement or script if the script is followed || Applicable ||
+|G150: Providing text based alternatives for live audio-only content || Yes || Deborah ||
 |-
-|G152: Setting animated gif images to stop blinking after n cycles (within 5 seconds)|| Applicable ||
+|G151: Providing a link to a text transcript of a prepared statement or script if the script is followed || Yes || Deborah ||
 |-
-|G153: Making the text easier to read || Applicable || applies to content, not presentation
+|G152: Setting animated gif images to stop blinking after n cycles (within 5 seconds)|| Yes || Liam ||
 |-
-|G155: Providing a checkbox in addition to a submit button || Applicable || DPUB use-case may be needed
+|G153: Making the text easier to read || Yes || Liam || applies to content, not presentation
 |-
-|G156: Using a technology that has commonly-available user agents that can change the foreground and background of blocks of text || Applicable || the ebook reading device should provide for this 
+|G155: Providing a checkbox in addition to a submit button || Yes || a11y meeting 4/2 || DPUB use-case may be needed
 |-
-|G157: Incorporating a live audio captioning service into a Web page || Not Applicable ||
+|G156: Using a technology that has commonly-available user agents that can change the foreground and background of blocks of text || Yes || Deborah || the ebook reading device should provide for this 
 |-
-|G158: Providing an alternative for time-based media for audio-only content || Applicable ||
+|G157: Incorporating a live audio captioning service into a Web page || Not Applicable || Deborah ||
 |-
-|G159: Providing an alternative for time-based media for video-only content || Applicable ||
+|G158: Providing an alternative for time-based media for audio-only content || Yes || Deborah ||
 |-
-|G160: Providing sign language versions of information, ideas, and processes that must be understood in order to use the content || Applicable ||
+|G159: Providing an alternative for time-based media for video-only content || Yes || Deborah ||
 |-
-|G161: Providing a search function to help users find content || Applicable ||
+|G160: Providing sign language versions of information, ideas, and processes that must be understood in order to use the content || Yes || Deborah ||
 |-
-|G162: Positioning labels to maximize predictability of relationships || Applicable ||
+|G161: Providing a search function to help users find content || Yes || Deborah ||
 |-
-|G163: Using standard diacritical marks that can be turned off || Applicable ||
+|G162: Positioning labels to maximize predictability of relationships || Yes || Liam ||
 |-
-|G164: Providing a stated period of time after submission of the form when the order can within which an online request (or transaction) may be updated, amended or canceled by the user after making the request || Applicable ||  DPUB use-case may be needed
+|G163: Using standard diacritical marks that can be turned off || Yes || Deborah ||
 |-
-|G165: Using the default focus indicator for the platform so that high visibility default focus indicators will carry over || Applicable ||
+|G164: Providing a stated period of time after submission of the form when the order can within which an online request (or transaction) may be updated, amended or canceled by the user after making the request || Yes || a11y meeting 4/2 ||  DPUB use-case may be needed
 |-
-|G166: Providing audio that describes the important video content and describing it as such || Applicable ||
+|G165: Using the default focus indicator for the platform so that high visibility default focus indicators will carry over || Yes || Liam ||
 |-
-|G167: Using an adjacent button to label the purpose of a field || Applicable ||
+|G166: Providing audio that describes the important video content and describing it as such || Yes || Liam ||
 |-
-|G168: Requesting confirmation to continue with selected action || Applicable ||
+|G167: Using an adjacent button to label the purpose of a field || Yes || Liam ||
 |-
-|G169: Aligning text on only one side || Applicable ||
+|G168: Requesting confirmation to continue with selected action || Yes || Deborah ||
 |-
-|G170: Providing a control near the beginning of the Web page that turns off sounds that play automatically || Applicable ||
+|G169: Aligning text on only one side || Yes || Liam ||
 |-
-|G171: Playing sounds only on user request || Applicable ||
+|G170: Providing a control near the beginning of the Web page that turns off sounds that play automatically || Yes || Deborah ||
 |-
-|G172: Providing a mechanism to remove full justification of text || Applicable ||
+|G171: Playing sounds only on user request || Yes || Liam ||
 |-
-|G173: Providing a version of a movie with audio descriptions || Applicable ||
+|G172: Providing a mechanism to remove full justification of text || Yes || Deborah ||
 |-
-|G174: Providing a control with a sufficient contrast ratio that allows users to switch to a presentation that uses sufficient contrast || Not Applicable ||
+|G173: Providing a version of a movie with audio descriptions || Yes || Liam ||
 |-
-|G175: Providing a multi color selection tool on the page for foreground and background colors || Not Applicable ||
+|G174: Providing a control with a sufficient contrast ratio that allows users to switch to a presentation that uses sufficient contrast || Not Applicable || Charles ||
 |-
-|G176: Keeping the flashing area small enough || Applicable ||
+|G175: Providing a multi color selection tool on the page for foreground and background colors || Not Applicable || Charles ||
 |-
-|G177: Providing suggested correction text || Applicable ||
+|G176: Keeping the flashing area small enough || Yes || Charles ||
 |-
-|G178: Providing controls on the Web page that allow users to incrementally change the size of all text on the page up to 200 percent || Not Applicable ||
+|G177: Providing suggested correction text || Yes || a11y meeting 4/2 ||
 |-
-|G179: Ensuring that there is no loss of content or functionality when the text resizes and text containers do not change their width || Applicable ||
+|G178: Providing controls on the Web page that allow users to incrementally change the size of all text on the page up to 200 percent || Not Applicable || a11y meeting 4/2 ||
 |-
-|G180: Providing the user with a means to set the time limit to 10 times the default time limit || Not Applicable ||
+|G179: Ensuring that there is no loss of content or functionality when the text resizes and text containers do not change their width || Yes || a11y meeting 4/2 ||
 |-
-|[[G181]]: Encoding user data as hidden or encrypted data in a re-authorization page || Refinement may be needed ||
+|G180: Providing the user with a means to set the time limit to 10 times the default time limit || Not Applicable || Charles ||
 |-
-|G182: Ensuring that additional visual cues are available when text color differences are used to convey information || Applicable ||
+|[[G181]]: Encoding user data as hidden or encrypted data in a re-authorization page || Refinement may be needed || a11y meeting 4/2 ||
 |-
-|G183: Using a contrast ratio of 3:1 with surrounding text and providing additional visual cues on focus for links or controls where color alone is used to identify them || Requires changes ||
+|G182: Ensuring that additional visual cues are available when text color differences are used to convey information || Yes || Charles ||
 |-
-|G184: Providing text instructions at the beginning of a form or set of fields that describes the necessary input || Applicable ||
+|[[G183]]: Using a contrast ratio of 3:1 with surrounding text and providing additional visual cues on focus for links or controls where color alone is used to identify them || Requires changes || Charles ||
 |-
-|G185: Linking to all of the pages on the site from the home page || Not Applicable ||
+|G184: Providing text instructions at the beginning of a form or set of fields that describes the necessary input || Yes || Charles ||
 |-
-|G186: Using a control in the Web page that stops moving, blinking, or auto-updating content || Applicable ||
+|G185: Linking to all of the pages on the site from the home page || Not Applicable || Charles ||
 |-
-|G187: Using a technology to include blinking content that can be turned off via the user agent || Applicable ||
+|G186: Using a control in the Web page that stops moving, blinking, or auto-updating content || Yes || Charles ||
 |-
-|G188: Providing a button on the page to increase line spaces and paragraph spaces || Not Applicable ||
+|G187: Using a technology to include blinking content that can be turned off via the user agent || Yes || Charles ||
 |-
-|G189: Providing a control near the beginning of the Web page that changes the link text || Not Applicable ||
+|G188: Providing a button on the page to increase line spaces and paragraph spaces || Not Applicable || Charles ||
 |-
-|G190: Providing a link adjacent to or associated with a non-conforming object that links to a conforming alternate version || Applicable ||
+|G189: Providing a control near the beginning of the Web page that changes the link text || Not Applicable || a11y meeting 4/2 ||
 |-
-|G191: Providing a link, button, or other mechanism that reloads the page without any blinking content || Applicable ||
+|G190: Providing a link adjacent to or associated with a non-conforming object that links to a conforming alternate version || Yes || Charles ||
 |-
-|G192: Fully conforming to specifications || Applicable ||
+|G191: Providing a link, button, or other mechanism that reloads the page without any blinking content || Yes || Charles ||
 |-
-|G193: Providing help by an assistant in the Web page || Applicable ||
+|G192: Fully conforming to specifications || Yes || Charles ||
 |-
-|G194: Providing spell checking and suggestions for text input || Applicable ||
+|G193: Providing help by an assistant in the Web page || Yes || Charles ||
 |-
-|G195: Using an author-supplied, highly visible focus indicator || Applicable ||
+|G194: Providing spell checking and suggestions for text input || Yes || Charles ||
 |-
-|G196: Using a text alternative on one item within a group of images that describes all items in the group || Applicable ||
+|G195: Using an author-supplied, highly visible focus indicator || Yes || Charles ||
 |-
-|G197: Using labels, names, and text alternatives consistently for content that has the same functionality || Applicable ||
+|G196: Using a text alternative on one item within a group of images that describes all items in the group || Yes || Charles ||
 |-
-|G198: Providing a way for the user to turn the time limit off || Applicable ||  DPUB use-case may be needed
+|G197: Using labels, names, and text alternatives consistently for content that has the same functionality || Yes || Liam ||
 |-
-|G199: Providing success feedback when data is submitted successfully || Applicable ||
+|G198: Providing a way for the user to turn the time limit off || Yes || Charles ||  DPUB use-case may be needed
 |-
-|G200: Opening new windows and tabs from a link only when necessary || Applicable ||
+|G199: Providing success feedback when data is submitted successfully || Yes || Liam ||
 |-
-|G201: Giving users advanced warning when opening a new window || Applicable ||
+|G200: Opening new windows and tabs from a link only when necessary || Yes || a11y meeting 4/2 ||
 |-
-|G202: Ensuring keyboard control for all functionality  || Applicable ||
+|G201: Giving users advanced warning when opening a new window || Yes || a11y meeting 4/2 ||
+|-
+|G202: Ensuring keyboard control for all functionality  || Yes || Liam ||
+|-
+|G203: Using a static text alternative to describe a talking head video  || Yes || Charles ||
+|-
+|G204: Not interfering with the user agent's reflow of text as the viewing window is narrowed  || Yes || Charles ||
+|-
+|G205: Including a text cue for colored form control labels  || Yes || Charles ||
+|-
+|G206: Providing options within the content to switch to a layout that does not require the user to scroll horizontally to read a line of text  || Yes || Charles ||
 |}
 March 2016
