@@ -1,0 +1,56 @@
+[[A11Y DPUB Techniques based on WCAG]] > DPUB Specific Techniques
+
+These WCAG Techniques are currently under review by the Digital Publishing Interest Group's Accessibility Task Force. Any changes marked are a draft and are NOT approved by the DPUB Accessibility Task Force and the WCAG Working Group
+==DPUB Specific Techniquess==
+
+{| class="wikitable"
+|-
+! Topic !! Comments !! Reference 
+|-
+|Page Numbers || mapping to a print page || 
+|-
+|Drop Cap || "UAAG recommendation: in new CSS standards but not widely supported. Only an accessibility issue if people are doing bad markup (dropped cap gets read separately.) Outreach to user agent creators and content creators needed." || http://www.w3.org/wiki/CSS3/Selectors/pseudo-elements/:first-letter
+|-
+|Notes (Footnotes, Asides, Author Notes, etc.) || "No action item:Hopefully coming soon, ARIA roles: role=”footnote” and role=”footnotes”. That should take care of labelling. Everything else, once the semantic roles exist, will follow from skippability or styling." || 
+|-
+|positional location of text to indicate different speakers || "Can this be accomplished in existing CSS?
+Use Case: comic strips have different speakers on different sides of the page.  
+Use Case: poetry 
+Use Case: different voices for different speakers.  " || http://www.w3.org/TR/css3-speech/
+|-
+|phonetic spellings of proper nouns (maybe indi work in w3c?) || "UAAG and WCAG recommendation.  
+Note: Pronunciation Lexicon (PLS) exists but it is insurmountably difficult to use 
+1. link to a URI to a pronunciation dictionary in your document..  eg. if you are writing a chemistry book to link to a chemistry pronunciation dictionary, local or shared.  
+2. support the linked pronunciation dictionary in reading systems." || "http://www.w3.org/2015/05/15-dpub-minutes.html#item01
+http://www.w3.org/TR/css3-speech/
+http://www.w3.org/TR/pronunciation-lexicon/"
+|-
+|how does layout improve comprehension? || we can bring this as an issue in our Note but we don't have a solution || http://www.w3.org/2015/05/15-dpub-minutes.html#item02
+|-
+|Deeply Nexted Heading Levels Best Practices, list titles || "Techniques / Tutorials recommendation:
+Best practice needs to be easier to find." || "http://www.w3.org/2015/05/15-dpub-minutes.html#item03
+http://www.w3.org/WAI/GL/wiki/Using_role%3Dheading
+https://lists.w3.org/Archives/Public/w3c-wai-ig/2015AprJun/0039.html"
+|-
+|Semantically needed List-Head || "WCAG recommendation: They need to exist." || http://www.w3.org/2015/05/15-dpub-minutes.html#item04
+|-
+|Skippability || "UAAG recommendation:This is a user preference / personalization issue. User must be able to customize what is visible, what is read, etc.
+Note 1: This should be an option for visual as well as aural presentation.
+Note 2: Skipped elements need to be discoverable later.
+Use Case: User does not want to hear page numbers or headers, but does want to hear footnotes." || http://www.daisy.org/z3986/specifications/d202skiprec/d202_skippability_rec.html
+|-
+|Escapable || "UAAG recommendation:
+Need to be able to immediately move to the next non-contained block element.
+Use Case: Skip from the middle of a long, complex table to the next paragraph or header." || 
+|-
+|Assessments || "UAAG recommendation:Mark Hakkinen is driving gap analysis and merging IMS QTI/APIP
+accessibility model to HTML/ARIA and WCAG. The bulk of these recommendations will come from their group; we will coordinate with them as they request. We've done outreach.
+Use Case: admins need to be able to control who gets extra time on timed controls, and how muc." || https://www.w3.org/community/accesslearn/
+|-
+|Diagrammar || "AI: research
+DPUG IG a11y needs to research Diagrammar and decide what if any recommendations we will give either to WCAG, UAAG, or the Diagrammar team."|| http://diagramcenter.org/
+|-
+|Annotations || "No action item:
+User created annotations and Highlights adding your own notes to a document must be accessible for creation and use. George has raised this with annotations WG." || 
+|}
+March 2016
